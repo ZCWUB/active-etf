@@ -180,19 +180,19 @@
    "kind": "stock"
   },
   {
-   "symbol": "3711",
-   "name": "日月光投控",
+   "symbol": "6223",
+   "name": "旺矽",
    "market": "TW",
-   "shares": 46000.0,
+   "shares": 6000.0,
    "weight": 2.02,
    "market_value": null,
    "kind": "stock"
   },
   {
-   "symbol": "6223",
-   "name": "旺矽",
+   "symbol": "3711",
+   "name": "日月光投控",
    "market": "TW",
-   "shares": 6000.0,
+   "shares": 46000.0,
    "weight": 2.02,
    "market_value": null,
    "kind": "stock"
@@ -379,5 +379,5 @@
   }
  ],
  "source": "fsitc.com.tw / 投資組合",
- "fetched_at": "2026-12-01T07:43:50+08:00"
+ "fetched_at": "2026-12-01T12:40:18+08:00"
 }

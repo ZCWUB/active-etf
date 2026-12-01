@@ -1,166 +1,517 @@
 {
- "updated_at": "2026-12-01T07:42:40+08:00",
+ "updated_at": "2026-12-01T12:39:15+08:00",
  "source": "TWSE ETF e添富商品頁（績效來源：全曜財經資訊）",
  "funds": {
   "00981A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "陳釧瑤",
+   "aum_100m": 2916.76,
+   "holders_10k": 103.8,
+   "performance": {
+    "d1": 6.77,
+    "w1": 14.97,
+    "m1": -13.58,
+    "m3": -19.88,
+    "m6": -23.79,
+    "y1": 51.15,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-10-13",
+     "amount": 0.63
+    },
+    {
+     "date": "2026-07-09",
+     "amount": 0.63
+    },
+    {
+     "date": "2026-04-10",
+     "amount": 0.41
+    }
+   ]
   },
   "00406A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "張書廷",
+   "aum_100m": 1855.76,
+   "holders_10k": 67.68,
+   "performance": {
+    "d1": 6.34,
+    "w1": 14.29,
+    "m1": -16.8,
+    "m3": -23.93,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-29",
+     "amount": 0.138
+    },
+    {
+     "date": "2026-11-27",
+     "amount": 0.138
+    },
+    {
+     "date": "2026-11-02",
+     "amount": 0.138
+    },
+    {
+     "date": "2026-09-30",
+     "amount": 0.138
+    }
+   ]
   },
   "00403A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "張哲瑋",
+   "aum_100m": 1252.76,
+   "holders_10k": 80.95,
+   "performance": {
+    "d1": 5.99,
+    "w1": 13.82,
+    "m1": -13.87,
+    "m3": -18.59,
+    "m6": -22.24,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00991A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "呂宏宇",
+   "aum_100m": 654.4,
+   "holders_10k": 32.21,
+   "performance": {
+    "d1": 7.55,
+    "w1": 17.88,
+    "m1": -18.26,
+    "m3": -26.18,
+    "m6": -29.23,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-08-14",
+     "amount": 0.77
+    }
+   ]
   },
   "00992A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "陳朝政",
+   "aum_100m": 420.1,
+   "holders_10k": 20.63,
+   "performance": {
+    "d1": 7.59,
+    "w1": 18.07,
+    "m1": -15.69,
+    "m3": -24.17,
+    "m6": -21.74,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-11-13",
+     "amount": 0.85
+    },
+    {
+     "date": "2026-08-11",
+     "amount": 0.47
+    }
+   ]
   },
   "00982A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "陳沅易",
+   "aum_100m": 415.86,
+   "holders_10k": 18.29,
+   "performance": {
+    "d1": 7.17,
+    "w1": 14.9,
+    "m1": -14.52,
+    "m3": -21.13,
+    "m6": -25.41,
+    "y1": 38.53,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-11",
+     "amount": 0.78
+    },
+    {
+     "date": "2026-09-11",
+     "amount": 0.64
+    },
+    {
+     "date": "2026-06-12",
+     "amount": 0.64
+    },
+    {
+     "date": "2026-03-25",
+     "amount": 0.377
+    }
+   ]
   },
   "00988A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "陳意婷",
+   "aum_100m": 352.1,
+   "holders_10k": 21.01,
+   "performance": {
+    "d1": 2.89,
+    "w1": 6.04,
+    "m1": -14.31,
+    "m3": -22.08,
+    "m6": -43.65,
+    "y1": 25.23,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00400A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "梁恩溢",
+   "aum_100m": 305.08,
+   "holders_10k": 14.96,
+   "performance": {
+    "d1": 6.53,
+    "w1": 13.97,
+    "m1": -14.0,
+    "m3": -19.56,
+    "m6": -17.32,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-02",
+     "amount": 0.12
+    },
+    {
+     "date": "2026-11-05",
+     "amount": 0.12
+    },
+    {
+     "date": "2026-10-05",
+     "amount": 0.12
+    },
+    {
+     "date": "2026-08-31",
+     "amount": 0.12
+    }
+   ]
   },
   "00990A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "吳昭豪",
+   "aum_100m": 268.87,
+   "holders_10k": 11.24,
+   "performance": {
+    "d1": 1.72,
+    "w1": 5.07,
+    "m1": -12.28,
+    "m3": -17.13,
+    "m6": -38.31,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00985A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "林浩詳",
+   "aum_100m": 267.52,
+   "holders_10k": 15.39,
+   "performance": {
+    "d1": 6.89,
+    "w1": 17.57,
+    "m1": -9.14,
+    "m3": -13.65,
+    "m6": -10.41,
+    "y1": 55.03,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-11-13",
+     "amount": 2.15
+    }
+   ]
   },
   "00405A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "高日告欣",
+   "aum_100m": 204.11,
+   "holders_10k": 12.93,
+   "performance": {
+    "d1": 6.58,
+    "w1": 14.87,
+    "m1": -15.74,
+    "m3": -22.29,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00407A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "趙偉志",
+   "aum_100m": 203.79,
+   "holders_10k": 11.45,
+   "performance": {
+    "d1": 7.85,
+    "w1": 16.52,
+    "m1": -14.27,
+    "m3": -21.21,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00980A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "游景德",
+   "aum_100m": 165.57,
+   "holders_10k": 7.48,
+   "performance": {
+    "d1": 6.21,
+    "w1": 15.69,
+    "m1": -14.93,
+    "m3": -21.26,
+    "m6": -18.36,
+    "y1": 41.89,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-11",
+     "amount": 0.00069
+    },
+    {
+     "date": "2026-12-11",
+     "amount": 0.688
+    },
+    {
+     "date": "2026-09-11",
+     "amount": 0.638
+    },
+    {
+     "date": "2026-06-12",
+     "amount": 0.48
+    }
+   ]
+  },
+  "00415A": {
+   "manager": "許育誌",
+   "aum_100m": 114.27,
+   "holders_10k": 6.11,
+   "performance": {
+    "d1": 8.33,
+    "w1": 16.85,
+    "m1": -19.11,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00984D": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
-  "00415A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "陳俊憲",
+   "aum_100m": 111.59,
+   "holders_10k": 1.51,
+   "performance": {
+    "d1": 0.31,
+    "w1": 0.63,
+    "m1": -0.05,
+    "m3": -0.95,
+    "m6": 0.57,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-23",
+     "amount": 0.085
+    },
+    {
+     "date": "2026-11-25",
+     "amount": 0.085
+    },
+    {
+     "date": "2026-10-28",
+     "amount": 0.085
+    },
+    {
+     "date": "2026-09-23",
+     "amount": 0.085
+    }
+   ]
   },
   "00409A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "胡家菱",
+   "aum_100m": 97.0,
+   "holders_10k": 5.43,
+   "performance": {
+    "d1": 3.02,
+    "w1": 2.86,
+    "m1": -21.67,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00999A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "游景德",
+   "aum_100m": 94.97,
+   "holders_10k": 8.32,
+   "performance": {
+    "d1": 5.0,
+    "w1": 11.93,
+    "m1": -14.12,
+    "m3": -20.71,
+    "m6": -16.93,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-10-15",
+     "amount": 0.29
+    }
+   ]
   },
   "00984A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "廖本隆",
+   "aum_100m": 91.32,
+   "holders_10k": 6.83,
+   "performance": {
+    "d1": 5.4,
+    "w1": 12.51,
+    "m1": -15.54,
+    "m3": -17.85,
+    "m6": -18.21,
+    "y1": 30.13,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-11-13",
+     "amount": 0.473
+    },
+    {
+     "date": "2026-08-11",
+     "amount": 0.415
+    },
+    {
+     "date": "2026-05-15",
+     "amount": 0.268
+    },
+    {
+     "date": "2026-02-12",
+     "amount": 0.168
+    }
+   ]
   },
   "00997A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "吳承恕",
+   "aum_100m": 86.94,
+   "holders_10k": 6.04,
+   "performance": {
+    "d1": 1.61,
+    "w1": 4.01,
+    "m1": -15.76,
+    "m3": -20.4,
+    "m6": -31.53,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-07-30",
+     "amount": 0.37
+    }
+   ]
   },
   "00418A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "戎宜蘋",
+   "aum_100m": 85.74,
+   "holders_10k": 2.85,
+   "performance": {
+    "d1": 7.1,
+    "w1": 17.08,
+    "m1": 0.0,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00993A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
-  "00412A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "郭勁甫",
+   "aum_100m": 75.1,
+   "holders_10k": 4.42,
+   "performance": {
+    "d1": 8.33,
+    "w1": 17.49,
+    "m1": -19.14,
+    "m3": -25.3,
+    "m6": -27.36,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00416A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "沈建宏",
+   "aum_100m": 68.37,
+   "holders_10k": 2.75,
+   "performance": {
+    "d1": 8.48,
+    "w1": 17.5,
+    "m1": 0.0,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": []
+  },
+  "00412A": {
+   "manager": "蕭惠中",
+   "aum_100m": 67.25,
+   "holders_10k": 3.87,
+   "performance": {
+    "d1": 5.86,
+    "w1": 11.4,
+    "m1": -16.13,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00998A": {
@@ -170,6 +521,43 @@
    "performance": {},
    "dividends": []
   },
+  "00996A": {
+   "manager": "王仲良",
+   "aum_100m": 48.14,
+   "holders_10k": 3.28,
+   "performance": {
+    "d1": 7.36,
+    "w1": 13.91,
+    "m1": -17.32,
+    "m3": -24.09,
+    "m6": -30.6,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-11-06",
+     "amount": 0.73
+    }
+   ]
+  },
+  "00402A": {
+   "manager": "洪華珍",
+   "aum_100m": 47.43,
+   "holders_10k": 3.75,
+   "performance": {
+    "d1": 1.44,
+    "w1": 4.31,
+    "m1": -9.89,
+    "m3": -11.31,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": []
+  },
   "00981D": {
    "manager": null,
    "aum_100m": null,
@@ -177,26 +565,38 @@
    "performance": {},
    "dividends": []
   },
-  "00402A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
-  "00996A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
   "00401A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "沈馨",
+   "aum_100m": 43.12,
+   "holders_10k": 2.22,
+   "performance": {
+    "d1": 4.64,
+    "w1": 10.36,
+    "m1": -11.22,
+    "m3": -13.68,
+    "m6": -12.54,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-04",
+     "amount": 0.138
+    },
+    {
+     "date": "2026-11-05",
+     "amount": 0.131
+    },
+    {
+     "date": "2026-10-06",
+     "amount": 0.125
+    },
+    {
+     "date": "2026-09-04",
+     "amount": 0.121
+    }
+   ]
   },
   "00411A": {
    "manager": null,
@@ -206,31 +606,113 @@
    "dividends": []
   },
   "00995A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "林奕邦",
+   "aum_100m": 37.49,
+   "holders_10k": 2.34,
+   "performance": {
+    "d1": 6.67,
+    "w1": 16.36,
+    "m1": -14.84,
+    "m3": -23.02,
+    "m6": -27.34,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-11-13",
+     "amount": 0.5
+    },
+    {
+     "date": "2026-11-13",
+     "amount": 0.5
+    }
+   ]
   },
   "00404A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "黃靜怡",
+   "aum_100m": 35.6,
+   "holders_10k": 2.84,
+   "performance": {
+    "d1": 4.81,
+    "w1": 12.89,
+    "m1": -12.11,
+    "m3": -12.81,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-10-13",
+     "amount": 0.36
+    }
+   ]
   },
   "00994A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "張正中",
+   "aum_100m": 29.62,
+   "holders_10k": 2.49,
+   "performance": {
+    "d1": 6.33,
+    "w1": 13.51,
+    "m1": -16.59,
+    "m3": -23.68,
+    "m6": -27.98,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-10-15",
+     "amount": 0.257
+    },
+    {
+     "date": "2026-07-13",
+     "amount": 0.462
+    }
+   ]
   },
   "00986D": {
    "manager": null,
    "aum_100m": null,
    "holders_10k": null,
    "performance": {},
+   "dividends": []
+  },
+  "00410A": {
+   "manager": "周力行",
+   "aum_100m": 19.22,
+   "holders_10k": 1.46,
+   "performance": {
+    "d1": 8.37,
+    "w1": 16.04,
+    "m1": -11.43,
+    "m3": -19.48,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": []
+  },
+  "00987A": {
+   "manager": "魏永祥",
+   "aum_100m": 19.31,
+   "holders_10k": 1.59,
+   "performance": {
+    "d1": 8.62,
+    "w1": 19.08,
+    "m1": -15.13,
+    "m3": -23.41,
+    "m6": -28.88,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00980D": {
@@ -240,33 +722,42 @@
    "performance": {},
    "dividends": []
   },
-  "00987A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
-  "00410A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
   "00413A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "郭明玉",
+   "aum_100m": 13.9,
+   "holders_10k": 0.69,
+   "performance": {
+    "d1": 7.6,
+    "w1": 16.73,
+    "m1": 0.0,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00408A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "張正中",
+   "aum_100m": 12.83,
+   "holders_10k": 0.93,
+   "performance": {
+    "d1": 5.65,
+    "w1": 11.98,
+    "m1": -15.41,
+    "m3": -23.63,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-11-13",
+     "amount": 0.21
+    }
+   ]
   },
   "00985D": {
    "manager": null,
@@ -276,31 +767,84 @@
    "dividends": []
   },
   "00983D": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "游陳達",
+   "aum_100m": 8.76,
+   "holders_10k": 0.36,
+   "performance": {
+    "d1": 0.0,
+    "w1": 0.31,
+    "m1": 0.21,
+    "m3": 1.78,
+    "m6": 1.66,
+    "y1": 2.55,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-10",
+     "amount": 0.061
+    },
+    {
+     "date": "2026-11-12",
+     "amount": 0.061
+    },
+    {
+     "date": "2026-10-14",
+     "amount": 0.061
+    },
+    {
+     "date": "2026-09-10",
+     "amount": 0.06
+    }
+   ]
   },
   "00989A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "蓋欣聖",
+   "aum_100m": 9.01,
+   "holders_10k": 0.61,
+   "performance": {
+    "d1": 1.0,
+    "w1": 5.07,
+    "m1": -9.5,
+    "m3": -10.89,
+    "m6": -15.7,
+    "y1": 0.27,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00983A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "唐祖蔭、王建武",
+   "aum_100m": 7.73,
+   "holders_10k": 0.81,
+   "performance": {
+    "d1": 1.2,
+    "w1": 4.89,
+    "m1": -12.56,
+    "m3": -11.57,
+    "m6": -9.52,
+    "y1": -9.74,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00420A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "王柏強",
+   "aum_100m": 6.71,
+   "holders_10k": 0.29,
+   "performance": {
+    "d1": 6.91,
+    "w1": 13.85,
+    "m1": 0.0,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00987D": {
@@ -311,24 +855,68 @@
    "dividends": []
   },
   "00982D": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
+   "manager": "黃詩紋",
+   "aum_100m": 6.42,
+   "holders_10k": 0.26,
+   "performance": {
+    "d1": -0.21,
+    "w1": 0.21,
+    "m1": 0.65,
+    "m3": 0.61,
+    "m6": -0.06,
+    "y1": -0.16,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": [
+    {
+     "date": "2026-12-10",
+     "amount": 0.052
+    },
+    {
+     "date": "2026-11-12",
+     "amount": 0.052
+    },
+    {
+     "date": "2026-10-14",
+     "amount": 0.052
+    },
+    {
+     "date": "2026-09-10",
+     "amount": 0.052
+    }
+   ]
   },
   "00986A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "蘇聖峰",
+   "aum_100m": 4.41,
+   "holders_10k": 0.45,
+   "performance": {
+    "d1": 1.22,
+    "w1": 2.8,
+    "m1": -9.76,
+    "m3": -12.36,
+    "m6": -16.97,
+    "y1": 9.57,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00419A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
+   "manager": "游信凱",
+   "aum_100m": 2.74,
+   "holders_10k": 0.08,
+   "performance": {
+    "d1": 7.13,
+    "w1": 0.0,
+    "m1": 0.0,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
    "dividends": []
   },
   "00423A": {

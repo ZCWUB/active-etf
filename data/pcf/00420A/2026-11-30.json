@@ -1,0 +1,257 @@
+{
+ "code": "00420A",
+ "issuer": "野村",
+ "fund_name": "",
+ "as_of": "2026-11-30",
+ "basis": "fund",
+ "nav_total": 675429994.0,
+ "fund_units": 64436000.0,
+ "unit_size": null,
+ "holdings": [
+  {
+   "symbol": "2330",
+   "name": "台灣積體電路製造",
+   "market": "TW",
+   "shares": 39000.0,
+   "weight": 13.16,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6857",
+   "name": "愛德萬測試",
+   "market": "JP",
+   "shares": 9200.0,
+   "weight": 7.92,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3017",
+   "name": "奇鋐科技",
+   "market": "TW",
+   "shares": 15000.0,
+   "weight": 6.71,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "009150",
+   "name": "三星電機",
+   "market": "KR",
+   "shares": 1825.0,
+   "weight": 6.13,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3037",
+   "name": "欣興電子",
+   "market": "TW",
+   "shares": 56000.0,
+   "weight": 5.89,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2454",
+   "name": "聯發科技",
+   "market": "TW",
+   "shares": 9000.0,
+   "weight": 5.32,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3081",
+   "name": "聯亞光電工業",
+   "market": "TW",
+   "shares": 19000.0,
+   "weight": 4.3,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2383",
+   "name": "台光電子材料",
+   "market": "TW",
+   "shares": 7000.0,
+   "weight": 4.11,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "000660",
+   "name": "愛思開海力士公司",
+   "market": "KR",
+   "shares": 818.0,
+   "weight": 3.71,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6981",
+   "name": "村田製作所",
+   "market": "JP",
+   "shares": 22500.0,
+   "weight": 3.7,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8035",
+   "name": "東京威力科創",
+   "market": "JP",
+   "shares": 12600.0,
+   "weight": 3.36,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "005930",
+   "name": "三星電子",
+   "market": "KR",
+   "shares": 4725.0,
+   "weight": 3.32,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3711",
+   "name": "日月光投資控股",
+   "market": "TW",
+   "shares": 38000.0,
+   "weight": 3.17,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4004",
+   "name": "Resonac",
+   "market": "JP",
+   "shares": 6800.0,
+   "weight": 2.84,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6861",
+   "name": "Keyence Corp",
+   "market": "JP",
+   "shares": 5800.0,
+   "weight": 2.68,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6223",
+   "name": "旺矽科技",
+   "market": "TW",
+   "shares": 4000.0,
+   "weight": 2.56,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3443",
+   "name": "創意電子",
+   "market": "TW",
+   "shares": 3000.0,
+   "weight": 2.49,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5801",
+   "name": "古河電氣工業",
+   "market": "JP",
+   "shares": 36400.0,
+   "weight": 2.26,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2308",
+   "name": "台達電子工業",
+   "market": "TW",
+   "shares": 13000.0,
+   "weight": 2.24,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2368",
+   "name": "金像電子（股）公司",
+   "market": "TW",
+   "shares": 13000.0,
+   "weight": 1.96,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5803",
+   "name": "藤倉",
+   "market": "JP",
+   "shares": 26100.0,
+   "weight": 1.91,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "095340",
+   "name": "ISC",
+   "market": "KR",
+   "shares": 3714.0,
+   "weight": 1.88,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2455",
+   "name": "全新光電科技",
+   "market": "TW",
+   "shares": 37000.0,
+   "weight": 1.73,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5274",
+   "name": "信驊科技",
+   "market": "TW",
+   "shares": 1000.0,
+   "weight": 1.56,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3653",
+   "name": "健策精密工業",
+   "market": "TW",
+   "shares": 2000.0,
+   "weight": 1.54,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4958",
+   "name": "臻鼎科技控股",
+   "market": "TW",
+   "shares": 24000.0,
+   "weight": 1.35,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2059",
+   "name": "川湖科技",
+   "market": "TW",
+   "shares": 1000.0,
+   "weight": 1.13,
+   "market_value": null,
+   "kind": "stock"
+  }
+ ],
+ "source": "nomurafunds.com.tw / 持股比重",
+ "fetched_at": "2026-12-01T12:39:49+08:00"
+}

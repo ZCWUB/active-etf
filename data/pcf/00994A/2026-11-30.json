@@ -261,19 +261,19 @@
    "kind": "stock"
   },
   {
-   "symbol": "5434",
-   "name": "崇越",
+   "symbol": "2303",
+   "name": "聯電",
    "market": "TW",
-   "shares": 50000.0,
+   "shares": 240000.0,
    "weight": 0.74,
    "market_value": null,
    "kind": "stock"
   },
   {
-   "symbol": "2303",
-   "name": "聯電",
+   "symbol": "5434",
+   "name": "崇越",
    "market": "TW",
-   "shares": 240000.0,
+   "shares": 50000.0,
    "weight": 0.74,
    "market_value": null,
    "kind": "stock"
@@ -325,5 +325,5 @@
   }
  ],
  "source": "fsitc.com.tw / 投資組合",
- "fetched_at": "2026-12-01T07:43:50+08:00"
+ "fetched_at": "2026-12-01T12:40:18+08:00"
 }
