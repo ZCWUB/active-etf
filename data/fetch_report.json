@@ -1,10 +1,10 @@
 {
- "ran_at": "2026-12-02T20:28:13+08:00",
+ "ran_at": "2026-12-03T20:34:14+08:00",
  "ok": [
   {
    "code": "00403A",
    "issuer": "統一",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 50,
    "basis": "fund",
    "changed": true
@@ -12,23 +12,23 @@
   {
    "code": "00411A",
    "issuer": "統一",
-   "as_of": "2026-12-01",
-   "holdings": 31,
+   "as_of": "2026-12-02",
+   "holdings": 30,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00981A",
    "issuer": "統一",
-   "as_of": "2026-12-02",
-   "holdings": 53,
+   "as_of": "2026-12-03",
+   "holdings": 51,
    "basis": "fund",
    "changed": true
   },
   {
    "code": "00987D",
    "issuer": "統一",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 3,
    "basis": "fund",
    "changed": true
@@ -36,15 +36,15 @@
   {
    "code": "00988A",
    "issuer": "統一",
-   "as_of": "2026-12-01",
-   "holdings": 35,
+   "as_of": "2026-12-02",
+   "holdings": 34,
    "basis": "fund",
    "changed": true
   },
   {
    "code": "00415A",
    "issuer": "群益",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 50,
    "basis": "fund",
    "changed": true
@@ -52,47 +52,47 @@
   {
    "code": "00982A",
    "issuer": "群益",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 56,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00992A",
    "issuer": "群益",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 45,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00997A",
    "issuer": "群益",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 42,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00990A",
    "issuer": "元大",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 39,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00409A",
    "issuer": "復華",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 50,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00418A",
    "issuer": "復華",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 35,
    "basis": "fund",
    "changed": true
@@ -100,15 +100,15 @@
   {
    "code": "00986D",
    "issuer": "復華",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 20,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00991A",
    "issuer": "復華",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 51,
    "basis": "fund",
    "changed": true
@@ -116,15 +116,15 @@
   {
    "code": "00998A",
    "issuer": "復華",
-   "as_of": "2026-12-01",
-   "holdings": 42,
+   "as_of": "2026-12-02",
+   "holdings": 43,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00400A",
    "issuer": "國泰",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 53,
    "basis": "fund",
    "changed": true
@@ -132,39 +132,39 @@
   {
    "code": "00406A",
    "issuer": "中國信託",
-   "as_of": "2026-12-02",
-   "holdings": 57,
+   "as_of": "2026-12-03",
+   "holdings": 58,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00981D",
    "issuer": "中國信託",
-   "as_of": "2026-12-01",
-   "holdings": 106,
+   "as_of": "2026-12-02",
+   "holdings": 105,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00983A",
    "issuer": "中國信託",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 39,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00995A",
    "issuer": "中國信託",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 57,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00405A",
    "issuer": "富邦",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 39,
    "basis": "fund",
    "changed": true
@@ -172,63 +172,63 @@
   {
    "code": "00982D",
    "issuer": "富邦",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 66,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00983D",
    "issuer": "富邦",
-   "as_of": "2026-12-01",
-   "holdings": 79,
+   "as_of": "2026-12-02",
+   "holdings": 80,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00407A",
    "issuer": "凱基",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 50,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00420A",
    "issuer": "野村",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 28,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00980A",
    "issuer": "野村",
-   "as_of": "2026-12-02",
-   "holdings": 50,
+   "as_of": "2026-12-03",
+   "holdings": 48,
    "basis": "fund",
    "changed": true
   },
   {
    "code": "00985A",
    "issuer": "野村",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 50,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00999A",
    "issuer": "野村",
-   "as_of": "2026-12-02",
-   "holdings": 62,
+   "as_of": "2026-12-03",
+   "holdings": 61,
    "basis": "fund",
    "changed": true
   },
   {
    "code": "00404A",
    "issuer": "聯博",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 50,
    "basis": "fund",
    "changed": true
@@ -236,15 +236,15 @@
   {
    "code": "00984D",
    "issuer": "聯博",
-   "as_of": "2026-12-01",
-   "holdings": 377,
+   "as_of": "2026-12-02",
+   "holdings": 376,
    "basis": "fund",
    "changed": true
   },
   {
    "code": "00401A",
    "issuer": "摩根",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 56,
    "basis": "fund",
    "changed": true
@@ -252,15 +252,15 @@
   {
    "code": "00989A",
    "issuer": "摩根",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 63,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00410A",
    "issuer": "永豐",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 18,
    "basis": "fund",
    "changed": true
@@ -268,63 +268,63 @@
   {
    "code": "00416A",
    "issuer": "台新",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 32,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00986A",
    "issuer": "台新",
-   "as_of": "2026-11-30",
-   "holdings": 29,
+   "as_of": "2026-12-01",
+   "holdings": 32,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00987A",
    "issuer": "台新",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 25,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00408A",
    "issuer": "第一金",
-   "as_of": "2026-12-02",
-   "holdings": 40,
+   "as_of": "2026-12-03",
+   "holdings": 42,
    "basis": "fund",
    "changed": true
   },
   {
    "code": "00994A",
    "issuer": "第一金",
-   "as_of": "2026-12-02",
-   "holdings": 33,
+   "as_of": "2026-12-03",
+   "holdings": 34,
    "basis": "fund",
    "changed": true
   },
   {
    "code": "00402A",
    "issuer": "安聯",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 49,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00412A",
    "issuer": "安聯",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "holdings": 53,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00984A",
    "issuer": "安聯",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 87,
    "basis": "fund",
    "changed": true
@@ -332,7 +332,7 @@
   {
    "code": "00993A",
    "issuer": "安聯",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "holdings": 51,
    "basis": "fund",
    "changed": true
