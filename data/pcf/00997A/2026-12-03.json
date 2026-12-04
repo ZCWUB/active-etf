@@ -1,0 +1,401 @@
+{
+ "code": "00997A",
+ "issuer": "群益",
+ "fund_name": "群益美國增長主動式ETF基金",
+ "as_of": "2026-12-03",
+ "basis": "fund",
+ "nav_total": 9370370944.0,
+ "fund_units": 1000377000.0,
+ "unit_size": 500000.0,
+ "holdings": [
+  {
+   "symbol": "AMD",
+   "name": "ADVANCED MICRO DEVICES",
+   "market": "US",
+   "shares": 29991.0,
+   "weight": 5.1727,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MU",
+   "name": "美光科技公司",
+   "market": "US",
+   "shares": 19200.0,
+   "weight": 5.1391,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AAPL",
+   "name": "蘋果公司",
+   "market": "US",
+   "shares": 41772.0,
+   "weight": 5.0954,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "STX",
+   "name": "希捷科技控股公開有限公司",
+   "market": "US",
+   "shares": 23562.0,
+   "weight": 4.82,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRWD",
+   "name": "Crowdstrike控股公司",
+   "market": "US",
+   "shares": 45209.0,
+   "weight": 4.3185,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "FTNT",
+   "name": "防特網公司",
+   "market": "US",
+   "shares": 64663.0,
+   "weight": 3.7426,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2330",
+   "name": "台積電",
+   "market": "TW",
+   "shares": 132000.0,
+   "weight": 3.2611,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "WDC",
+   "name": "WESTERN DIGITAL CORP",
+   "market": "US",
+   "shares": 27614.0,
+   "weight": 3.2026,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NVDA",
+   "name": "輝達公司",
+   "market": "US",
+   "shares": 58576.0,
+   "weight": 3.1017,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista網路公司",
+   "market": "US",
+   "shares": 41873.0,
+   "weight": 2.9621,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SNDK",
+   "name": "晟碟公司（德拉瓦州）",
+   "market": "US",
+   "shares": 82576.0,
+   "weight": 2.9365,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "ALPHABET INC-CL A",
+   "market": "US",
+   "shares": 26903.0,
+   "weight": 2.7599,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SPCX",
+   "name": "太空探索科技公司",
+   "market": "US",
+   "shares": 56330.0,
+   "weight": 2.7484,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ABBV",
+   "name": "艾伯維公司",
+   "market": "US",
+   "shares": 27170.0,
+   "weight": 2.7289,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRL",
+   "name": "查爾斯河實驗室國際公司",
+   "market": "US",
+   "shares": 21222.0,
+   "weight": 2.6833,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "009150",
+   "name": "三星電機",
+   "market": "KR",
+   "shares": 8900.0,
+   "weight": 2.5074,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "DELL",
+   "name": "戴爾科技公司",
+   "market": "US",
+   "shares": 17000.0,
+   "weight": 2.249,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMAT",
+   "name": "應用材料",
+   "market": "US",
+   "shares": 18332.0,
+   "weight": 2.2183,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SN",
+   "name": "SharkNinja公司",
+   "market": "US",
+   "shares": 22618.0,
+   "weight": 2.0521,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "INTC",
+   "name": "英特爾",
+   "market": "US",
+   "shares": 91816.0,
+   "weight": 2.0362,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "微軟公司",
+   "market": "US",
+   "shares": 12020.0,
+   "weight": 1.9745,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LRCX",
+   "name": "科林研發股份有限公司",
+   "market": "US",
+   "shares": 26011.0,
+   "weight": 1.9296,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PLTR",
+   "name": "帕蘭提爾科技公司",
+   "market": "US",
+   "shares": 29990.0,
+   "weight": 1.9171,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TXN",
+   "name": "德州儀器公司",
+   "market": "US",
+   "shares": 17765.0,
+   "weight": 1.8407,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CSCO",
+   "name": "CISCO SYSTEMS INC",
+   "market": "US",
+   "shares": 46687.0,
+   "weight": 1.7906,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "market": "US",
+   "shares": 10409.0,
+   "weight": 1.6908,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "APH",
+   "name": "安費諾",
+   "market": "US",
+   "shares": 52516.0,
+   "weight": 1.5159,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AVGO",
+   "name": "博通公司",
+   "market": "US",
+   "shares": 11017.0,
+   "weight": 1.3331,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "KLAC",
+   "name": "KLA CORP",
+   "market": "US",
+   "shares": 24570.0,
+   "weight": 1.3331,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GE",
+   "name": "奇異公司",
+   "market": "US",
+   "shares": 10935.0,
+   "weight": 1.3057,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "HWM",
+   "name": "Howmet航太公司",
+   "market": "US",
+   "shares": 15147.0,
+   "weight": 1.2323,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "U",
+   "name": "UNITY",
+   "market": "US",
+   "shares": 66793.0,
+   "weight": 1.1867,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology Inc",
+   "market": "US",
+   "shares": 20339.0,
+   "weight": 1.1548,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ADI",
+   "name": "亞德諾公司",
+   "market": "US",
+   "shares": 8609.0,
+   "weight": 1.1077,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "FROG",
+   "name": "JFrog有限公司",
+   "market": "US",
+   "shares": 26000.0,
+   "weight": 1.0893,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6787",
+   "name": "名幸電子股份有限公司",
+   "market": "JP",
+   "shares": 40000.0,
+   "weight": 1.0836,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LMT",
+   "name": "洛克希德馬丁",
+   "market": "US",
+   "shares": 4854.0,
+   "weight": 1.0554,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare公司",
+   "market": "US",
+   "shares": 8000.0,
+   "weight": 1.0512,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "VRT",
+   "name": "維諦控股公司",
+   "market": "US",
+   "shares": 12136.0,
+   "weight": 0.8772,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CDNS",
+   "name": "Cadence設計系統公司",
+   "market": "US",
+   "shares": 7874.0,
+   "weight": 0.8479,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "DDOG",
+   "name": "數據狗公司",
+   "market": "US",
+   "shares": 11884.0,
+   "weight": 0.7963,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ARM",
+   "name": "安謀控股公開有限公司",
+   "market": "US",
+   "shares": 10410.0,
+   "weight": 0.6576,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "VEEV",
+   "name": "Veeva系統公司",
+   "market": "US",
+   "shares": 5011.0,
+   "weight": 0.4713,
+   "market_value": null,
+   "kind": "stock"
+  }
+ ],
+ "source": "capitalfund.com.tw / 申購買回清單",
+ "fetched_at": "2026-12-05T02:58:49+08:00"
+}
