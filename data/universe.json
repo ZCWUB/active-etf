@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:46:39+08:00",
+ "updated_at": "2026-12-08T11:28:28+08:00",
  "source": "TWSE ETF e添富",
  "count": 51,
  "funds": [
@@ -239,9 +239,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 63.5777919,
+   "aum_100m": 63.7775964,
    "holders": null,
-   "close": 15.93
+   "close": 16.03
   },
   {
    "code": "00402A",
@@ -269,9 +269,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 46.2984256,
+   "aum_100m": 46.3603636,
    "holders": null,
-   "close": 10.11
+   "close": 10.1
   },
   {
    "code": "00411A",
@@ -279,9 +279,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 44.3359464,
+   "aum_100m": 42.678756400000005,
    "holders": null,
-   "close": 9.09
+   "close": 8.91
   },
   {
    "code": "00401A",
@@ -339,9 +339,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 18.943749530999998,
+   "aum_100m": 18.970800534,
    "holders": null,
-   "close": 19.53
+   "close": 19.56
   },
   {
    "code": "00986D",
@@ -351,7 +351,7 @@
    "listing_date": "",
    "aum_100m": 18.9145287,
    "holders": null,
-   "close": 14.31
+   "close": 14.3
   },
   {
    "code": "00987A",
@@ -389,9 +389,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 11.0008448,
+   "aum_100m": 11.0564608,
    "holders": null,
-   "close": 9.91
+   "close": 9.94
   },
   {
    "code": "00983D",
@@ -449,9 +449,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 5.8523,
+   "aum_100m": 5.8757092,
    "holders": null,
-   "close": 9.98
+   "close": 10.04
   },
   {
    "code": "00986A",
@@ -462,16 +462,6 @@
    "aum_100m": 5.0,
    "holders": 4429.0,
    "close": 12.71
-  },
-  {
-   "code": "00422A",
-   "name": "主動摩根歐洲鑫收",
-   "issuer": "",
-   "kind": "equity",
-   "listing_date": "",
-   "aum_100m": 3.6301458,
-   "holders": null,
-   "close": null
   },
   {
    "code": "00419A",
@@ -486,6 +476,16 @@
   {
    "code": "00421A",
    "name": "主動摩根日本鑫收",
+   "issuer": "摩根",
+   "kind": "equity",
+   "listing_date": "2026-12-09",
+   "aum_100m": 0.0,
+   "holders": null,
+   "close": 0.0
+  },
+  {
+   "code": "00422A",
+   "name": "主動摩根歐洲鑫收",
    "issuer": "",
    "kind": "equity",
    "listing_date": "2026-12-09",

@@ -1,0 +1,464 @@
+{
+ "code": "00409A",
+ "issuer": "復華",
+ "fund_name": "復華全球未來50主動式ETF基金",
+ "as_of": "2026-12-07",
+ "basis": "fund",
+ "nav_total": 9987251337.0,
+ "fund_units": 1444948000.0,
+ "unit_size": null,
+ "holdings": [
+  {
+   "symbol": "PLTR",
+   "name": "帕蘭提爾科技公司",
+   "market": "US",
+   "shares": 115500.0,
+   "weight": 6.776,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SPCX",
+   "name": "太空探索科技公司",
+   "market": "US",
+   "shares": 154000.0,
+   "weight": 6.523,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare公司",
+   "market": "US",
+   "shares": 44592.0,
+   "weight": 5.338,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "market": "US",
+   "shares": 33600.0,
+   "weight": 5.053,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRWD",
+   "name": "Crowdstrike控股公司",
+   "market": "US",
+   "shares": 55000.0,
+   "weight": 4.461,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2383",
+   "name": "台光電子",
+   "market": "TW",
+   "shares": 103000.0,
+   "weight": 4.151,
+   "market_value": 414575000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ANT",
+   "name": "Anthropic公司",
+   "market": "US",
+   "shares": 99000.0,
+   "weight": 3.784,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NTSK",
+   "name": "Netskope Inc",
+   "market": "US",
+   "shares": 279000.0,
+   "weight": 3.223,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BE",
+   "name": "布魯姆能源公司",
+   "market": "US",
+   "shares": 48000.0,
+   "weight": 3.097,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista網路公司",
+   "market": "US",
+   "shares": 48000.0,
+   "weight": 3.032,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3017",
+   "name": "奇鋐科技",
+   "market": "TW",
+   "shares": 114000.0,
+   "weight": 2.934,
+   "market_value": 292980000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3037",
+   "name": "欣興電子",
+   "market": "TW",
+   "shares": 386000.0,
+   "weight": 2.744,
+   "market_value": 274060000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "FROG",
+   "name": "JFrog有限公司",
+   "market": "US",
+   "shares": 68500.0,
+   "weight": 2.519,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "COHR",
+   "name": "高意公司",
+   "market": "US",
+   "shares": 30200.0,
+   "weight": 2.384,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LLY",
+   "name": "禮來公司",
+   "market": "US",
+   "shares": 5000.0,
+   "weight": 2.36,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MRNA",
+   "name": "莫德納公司",
+   "market": "US",
+   "shares": 27300.0,
+   "weight": 2.331,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet公司",
+   "market": "US",
+   "shares": 23000.0,
+   "weight": 2.187,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NTRA",
+   "name": "那提拉公司",
+   "market": "US",
+   "shares": 20600.0,
+   "weight": 2.067,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TTWO",
+   "name": "Take-Two互動軟體公司",
+   "market": "US",
+   "shares": 24000.0,
+   "weight": 1.84,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SNOW",
+   "name": "Snowflake公司",
+   "market": "US",
+   "shares": 19500.0,
+   "weight": 1.82,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "亞馬遜公司",
+   "market": "US",
+   "shares": 20500.0,
+   "weight": 1.729,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4004",
+   "name": "Resonac控股公司",
+   "market": "JP",
+   "shares": 62000.0,
+   "weight": 1.684,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6787",
+   "name": "名幸電子股份有限公司",
+   "market": "JP",
+   "shares": 79700.0,
+   "weight": 1.647,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TSM",
+   "name": "台灣積體電路製造股份有限公司",
+   "market": "US",
+   "shares": 14000.0,
+   "weight": 1.576,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4062",
+   "name": "揖斐電有限公司",
+   "market": "JP",
+   "shares": 120000.0,
+   "weight": 1.433,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ZS",
+   "name": "Zscaler公司",
+   "market": "US",
+   "shares": 15000.0,
+   "weight": 1.357,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "OKTA",
+   "name": "Okta公司",
+   "market": "US",
+   "shares": 18000.0,
+   "weight": 1.241,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TSLA",
+   "name": "特斯拉公司",
+   "market": "US",
+   "shares": 10000.0,
+   "weight": 1.216,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2313",
+   "name": "華通電腦",
+   "market": "TW",
+   "shares": 549000.0,
+   "weight": 1.193,
+   "market_value": 119133000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8996",
+   "name": "高力熱處",
+   "market": "TW",
+   "shares": 100000.0,
+   "weight": 1.192,
+   "market_value": 119000000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3653",
+   "name": "健策精密",
+   "market": "TW",
+   "shares": 24000.0,
+   "weight": 1.103,
+   "market_value": 110160000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "微軟公司",
+   "market": "US",
+   "shares": 7150.0,
+   "weight": 1.083,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "META",
+   "name": "Meta平台公司",
+   "market": "US",
+   "shares": 5000.0,
+   "weight": 1.075,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6857",
+   "name": "愛德萬測試",
+   "market": "JP",
+   "shares": 18000.0,
+   "weight": 1.028,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMD",
+   "name": "超微半導體公司",
+   "market": "US",
+   "shares": 7100.0,
+   "weight": 1.006,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3711",
+   "name": "日月光投",
+   "market": "TW",
+   "shares": 185000.0,
+   "weight": 1.004,
+   "market_value": 100270000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik公司",
+   "market": "US",
+   "shares": 27000.0,
+   "weight": 0.985,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "REGN",
+   "name": "Regeneron Pharmaceuticals In",
+   "market": "US",
+   "shares": 2800.0,
+   "weight": 0.958,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "000660",
+   "name": "愛思開海力士公司",
+   "market": "KR",
+   "shares": 3000.0,
+   "weight": 0.932,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SEI",
+   "name": "索拉羅斯能源基礎設施公司",
+   "market": "US",
+   "shares": 33000.0,
+   "weight": 0.714,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6223",
+   "name": "旺矽科技",
+   "market": "TW",
+   "shares": 15000.0,
+   "weight": 0.67,
+   "market_value": 66900000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "FTNT",
+   "name": "防特網公司",
+   "market": "US",
+   "shares": 10000.0,
+   "weight": 0.556,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3105",
+   "name": "穩懋半導",
+   "market": "TW",
+   "shares": 83000.0,
+   "weight": 0.437,
+   "market_value": 43658000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NEE",
+   "name": "新紀元能源公司",
+   "market": "US",
+   "shares": 10000.0,
+   "weight": 0.288,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TXN",
+   "name": "德州儀器公司",
+   "market": "US",
+   "shares": 2000.0,
+   "weight": 0.181,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AAPL",
+   "name": "蘋果公司",
+   "market": "US",
+   "shares": 1000.0,
+   "weight": 0.115,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GILD",
+   "name": "吉利德科學公司",
+   "market": "US",
+   "shares": 1000.0,
+   "weight": 0.057,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MRK",
+   "name": "默克藥廠",
+   "market": "US",
+   "shares": 1000.0,
+   "weight": 0.047,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TEM",
+   "name": "Tempus AI公司",
+   "market": "US",
+   "shares": 1000.0,
+   "weight": 0.02,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LITE",
+   "name": "魯門特姆控股公司",
+   "market": "US",
+   "shares": 100.0,
+   "weight": 0.018,
+   "market_value": null,
+   "kind": "stock"
+  }
+ ],
+ "source": "fhtrust.com.tw / 基金資產明細",
+ "fetched_at": "2026-12-08T11:31:34+08:00"
+}

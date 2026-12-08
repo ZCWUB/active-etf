@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:49:21+08:00",
+ "updated_at": "2026-12-08T11:30:23+08:00",
  "source": "TWSE ETF e添富商品頁（績效來源：全曜財經資訊）",
  "funds": {
   "00981A": {
@@ -903,13 +903,6 @@
    },
    "dividends": []
   },
-  "00422A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
   "00419A": {
    "manager": "游信凱",
    "aum_100m": 2.61,
@@ -927,6 +920,22 @@
    "dividends": []
   },
   "00421A": {
+   "manager": "吳昱聰",
+   "aum_100m": 0.0,
+   "holders_10k": 0.0,
+   "performance": {
+    "d1": 0.0,
+    "w1": 0.0,
+    "m1": 0.0,
+    "m3": 0.0,
+    "m6": 0.0,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": []
+  },
+  "00422A": {
    "manager": "吳昱聰",
    "aum_100m": 0.0,
    "holders_10k": 0.0,
