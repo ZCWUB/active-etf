@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T11:28:28+08:00",
+ "updated_at": "2026-12-09T05:54:25+08:00",
  "source": "TWSE ETF e添富",
  "count": 51,
  "funds": [
@@ -9,9 +9,9 @@
    "issuer": "統一",
    "kind": "equity",
    "listing_date": "2025-05-27",
-   "aum_100m": 2625.0,
+   "aum_100m": 2613.0,
    "holders": 1026223.0,
-   "close": 21.3
+   "close": 21.42
   },
   {
    "code": "00406A",
@@ -19,9 +19,9 @@
    "issuer": "中國信託",
    "kind": "equity",
    "listing_date": "2026-06-11",
-   "aum_100m": 1763.0,
+   "aum_100m": 1794.0,
    "holders": 694507.0,
-   "close": 6.47
+   "close": 6.51
   },
   {
    "code": "00403A",
@@ -29,9 +29,9 @@
    "issuer": "統一",
    "kind": "equity",
    "listing_date": "2026-05-12",
-   "aum_100m": 1164.0,
+   "aum_100m": 1157.0,
    "holders": 801964.0,
-   "close": 7.87
+   "close": 7.92
   },
   {
    "code": "00991A",
@@ -39,19 +39,9 @@
    "issuer": "復華",
    "kind": "equity",
    "listing_date": "2025-12-18",
-   "aum_100m": 574.0,
+   "aum_100m": 569.0,
    "holders": 320867.0,
-   "close": 12.15
-  },
-  {
-   "code": "00992A",
-   "name": "主動群益科技創新",
-   "issuer": "群益",
-   "kind": "equity",
-   "listing_date": "2025-12-30",
-   "aum_100m": 400.0,
-   "holders": 205967.0,
-   "close": 12.38
+   "close": 12.19
   },
   {
    "code": "00982A",
@@ -59,9 +49,19 @@
    "issuer": "群益",
    "kind": "equity",
    "listing_date": "2025-05-22",
-   "aum_100m": 393.0,
+   "aum_100m": 402.0,
    "holders": 181922.0,
-   "close": 15.93
+   "close": 16.39
+  },
+  {
+   "code": "00992A",
+   "name": "主動群益科技創新",
+   "issuer": "群益",
+   "kind": "equity",
+   "listing_date": "2025-12-30",
+   "aum_100m": 398.0,
+   "holders": 205967.0,
+   "close": 12.46
   },
   {
    "code": "00988A",
@@ -69,9 +69,9 @@
    "issuer": "統一",
    "kind": "equity",
    "listing_date": "2025-11-05",
-   "aum_100m": 379.0,
+   "aum_100m": 358.0,
    "holders": 208377.0,
-   "close": 12.89
+   "close": 12.74
   },
   {
    "code": "00400A",
@@ -79,9 +79,9 @@
    "issuer": "國泰",
    "kind": "equity",
    "listing_date": "2026-04-09",
-   "aum_100m": 282.0,
+   "aum_100m": 281.0,
    "holders": 147328.0,
-   "close": 11.0
+   "close": 11.06
   },
   {
    "code": "00990A",
@@ -89,9 +89,9 @@
    "issuer": "元大",
    "kind": "equity",
    "listing_date": "2025-12-22",
-   "aum_100m": 278.0,
+   "aum_100m": 269.0,
    "holders": 111412.0,
-   "close": 12.52
+   "close": 12.44
   },
   {
    "code": "00985A",
@@ -99,9 +99,9 @@
    "issuer": "野村",
    "kind": "equity",
    "listing_date": "2025-07-21",
-   "aum_100m": 249.0,
+   "aum_100m": 251.0,
    "holders": 153110.0,
-   "close": 16.91
+   "close": 17.07
   },
   {
    "code": "00407A",
@@ -111,7 +111,7 @@
    "listing_date": "2026-06-24",
    "aum_100m": 191.0,
    "holders": 113764.0,
-   "close": 7.22
+   "close": 7.23
   },
   {
    "code": "00405A",
@@ -119,7 +119,7 @@
    "issuer": "富邦",
    "kind": "equity",
    "listing_date": "2026-06-09",
-   "aum_100m": 186.0,
+   "aum_100m": 185.0,
    "holders": 128060.0,
    "close": 6.37
   },
@@ -129,9 +129,9 @@
    "issuer": "野村",
    "kind": "equity",
    "listing_date": "2025-05-05",
-   "aum_100m": 156.0,
+   "aum_100m": 155.0,
    "holders": 74221.0,
-   "close": 17.7
+   "close": 17.8
   },
   {
    "code": "00984D",
@@ -151,7 +151,7 @@
    "listing_date": "2026-10-20",
    "aum_100m": 112.0,
    "holders": 60661.0,
-   "close": 6.96
+   "close": 7.01
   },
   {
    "code": "00409A",
@@ -159,19 +159,9 @@
    "issuer": "復華",
    "kind": "equity",
    "listing_date": "2026-09-02",
-   "aum_100m": 105.0,
+   "aum_100m": 100.0,
    "holders": 53959.0,
-   "close": 7.03
-  },
-  {
-   "code": "00997A",
-   "name": "主動群益美國增長",
-   "issuer": "群益",
-   "kind": "equity",
-   "listing_date": "2026-04-14",
-   "aum_100m": 91.0,
-   "holders": 60074.0,
-   "close": 8.97
+   "close": 6.93
   },
   {
    "code": "00999A",
@@ -181,7 +171,7 @@
    "listing_date": "2026-05-05",
    "aum_100m": 90.0,
    "holders": 82902.0,
-   "close": 8.34
+   "close": 8.44
   },
   {
    "code": "00984A",
@@ -191,7 +181,17 @@
    "listing_date": "2025-07-14",
    "aum_100m": 88.0,
    "holders": 67972.0,
-   "close": 12.02
+   "close": 12.14
+  },
+  {
+   "code": "00997A",
+   "name": "主動群益美國增長",
+   "issuer": "群益",
+   "kind": "equity",
+   "listing_date": "2026-04-14",
+   "aum_100m": 87.0,
+   "holders": 60074.0,
+   "close": 8.85
   },
   {
    "code": "00418A",
@@ -199,7 +199,7 @@
    "issuer": "復華",
    "kind": "equity",
    "listing_date": "2026-11-11",
-   "aum_100m": 81.0,
+   "aum_100m": 80.0,
    "holders": 28329.0,
    "close": 8.45
   },
@@ -209,9 +209,9 @@
    "issuer": "安聯",
    "kind": "equity",
    "listing_date": "2026-02-03",
-   "aum_100m": 72.0,
+   "aum_100m": 73.0,
    "holders": 43722.0,
-   "close": 9.48
+   "close": 9.56
   },
   {
    "code": "00412A",
@@ -219,9 +219,9 @@
    "issuer": "安聯",
    "kind": "equity",
    "listing_date": "2026-10-13",
-   "aum_100m": 71.0,
+   "aum_100m": 67.0,
    "holders": 38209.0,
-   "close": 7.03
+   "close": 7.05
   },
   {
    "code": "00416A",
@@ -231,7 +231,7 @@
    "listing_date": "2026-11-03",
    "aum_100m": 66.0,
    "holders": 27124.0,
-   "close": 7.81
+   "close": 7.9
   },
   {
    "code": "00998A",
@@ -239,7 +239,7 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 63.7775964,
+   "aum_100m": 64.0972836,
    "holders": null,
    "close": 16.03
   },
@@ -249,7 +249,7 @@
    "issuer": "安聯",
    "kind": "equity",
    "listing_date": "2026-06-09",
-   "aum_100m": 49.0,
+   "aum_100m": 48.0,
    "holders": 37361.0,
    "close": 8.46
   },
@@ -261,7 +261,7 @@
    "listing_date": "2026-03-25",
    "aum_100m": 47.0,
    "holders": 32651.0,
-   "close": 9.52
+   "close": 9.56
   },
   {
    "code": "00981D",
@@ -269,9 +269,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 46.3603636,
+   "aum_100m": 46.3346708,
    "holders": null,
-   "close": 10.1
+   "close": 10.11
   },
   {
    "code": "00411A",
@@ -279,9 +279,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 42.678756400000005,
+   "aum_100m": 42.8227792,
    "holders": null,
-   "close": 8.91
+   "close": 8.93
   },
   {
    "code": "00401A",
@@ -289,9 +289,9 @@
    "issuer": "摩根",
    "kind": "equity",
    "listing_date": "2026-04-10",
-   "aum_100m": 41.0,
+   "aum_100m": 42.0,
    "holders": 22273.0,
-   "close": 11.09
+   "close": 11.23
   },
   {
    "code": "00995A",
@@ -301,7 +301,7 @@
    "listing_date": "2026-01-22",
    "aum_100m": 36.0,
    "holders": 23273.0,
-   "close": 12.05
+   "close": 12.11
   },
   {
    "code": "00404A",
@@ -311,7 +311,7 @@
    "listing_date": "2026-06-09",
    "aum_100m": 35.0,
    "holders": 28422.0,
-   "close": 7.72
+   "close": 7.82
   },
   {
    "code": "00994A",
@@ -319,9 +319,9 @@
    "issuer": "第一金",
    "kind": "equity",
    "listing_date": "2026-01-07",
-   "aum_100m": 28.0,
+   "aum_100m": 27.0,
    "holders": 24757.0,
-   "close": 12.0
+   "close": 11.97
   },
   {
    "code": "00410A",
@@ -331,7 +331,7 @@
    "listing_date": "2026-08-03",
    "aum_100m": 20.0,
    "holders": 14542.0,
-   "close": 9.56
+   "close": 9.84
   },
   {
    "code": "00980D",
@@ -339,9 +339,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 18.970800534,
+   "aum_100m": 18.93473253,
    "holders": null,
-   "close": 19.56
+   "close": 19.54
   },
   {
    "code": "00986D",
@@ -349,7 +349,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 18.9145287,
+   "aum_100m": 18.901311,
    "holders": null,
    "close": 14.3
   },
@@ -361,17 +361,7 @@
    "listing_date": "2025-12-30",
    "aum_100m": 18.0,
    "holders": 15836.0,
-   "close": 11.97
-  },
-  {
-   "code": "00413A",
-   "name": "主動玉山關鍵科技",
-   "issuer": "玉山",
-   "kind": "equity",
-   "listing_date": "2026-11-11",
-   "aum_100m": 13.0,
-   "holders": 6602.0,
-   "close": 9.2
+   "close": 12.0
   },
   {
    "code": "00408A",
@@ -381,7 +371,17 @@
    "listing_date": "2026-07-15",
    "aum_100m": 12.0,
    "holders": 9231.0,
-   "close": 7.37
+   "close": 7.4
+  },
+  {
+   "code": "00413A",
+   "name": "主動玉山關鍵科技",
+   "issuer": "玉山",
+   "kind": "equity",
+   "listing_date": "2026-11-11",
+   "aum_100m": 12.0,
+   "holders": 6602.0,
+   "close": 9.26
   },
   {
    "code": "00985D",
@@ -389,9 +389,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 11.0564608,
+   "aum_100m": 11.0230912,
    "holders": null,
-   "close": 9.94
+   "close": 9.93
   },
   {
    "code": "00983D",
@@ -401,7 +401,7 @@
    "listing_date": "2025-10-14",
    "aum_100m": 9.0,
    "holders": 3582.0,
-   "close": 9.87
+   "close": 9.89
   },
   {
    "code": "00989A",
@@ -411,7 +411,7 @@
    "listing_date": "2025-10-22",
    "aum_100m": 9.0,
    "holders": 6120.0,
-   "close": 15.56
+   "close": 15.39
   },
   {
    "code": "00983A",
@@ -421,7 +421,7 @@
    "listing_date": "2025-06-18",
    "aum_100m": 8.0,
    "holders": 8008.0,
-   "close": 10.95
+   "close": 10.91
   },
   {
    "code": "00420A",
@@ -431,7 +431,7 @@
    "listing_date": "2026-11-19",
    "aum_100m": 6.0,
    "holders": 2379.0,
-   "close": 10.19
+   "close": 10.25
   },
   {
    "code": "00982D",
@@ -441,7 +441,7 @@
    "listing_date": "2025-10-14",
    "aum_100m": 6.0,
    "holders": 2574.0,
-   "close": 9.57
+   "close": 9.59
   },
   {
    "code": "00987D",
@@ -449,29 +449,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 5.8757092,
+   "aum_100m": 5.8581523,
    "holders": null,
    "close": 10.04
-  },
-  {
-   "code": "00986A",
-   "name": "主動台新龍頭成長",
-   "issuer": "台新",
-   "kind": "equity",
-   "listing_date": "2025-08-27",
-   "aum_100m": 5.0,
-   "holders": 4429.0,
-   "close": 12.71
-  },
-  {
-   "code": "00419A",
-   "name": "主動施羅德AI台股",
-   "issuer": "施羅德",
-   "kind": "equity",
-   "listing_date": "2026-11-26",
-   "aum_100m": 3.0,
-   "holders": 1318.0,
-   "close": 10.42
   },
   {
    "code": "00421A",
@@ -479,7 +459,7 @@
    "issuer": "摩根",
    "kind": "equity",
    "listing_date": "2026-12-09",
-   "aum_100m": 0.0,
+   "aum_100m": 4.0,
    "holders": null,
    "close": 0.0
   },
@@ -489,9 +469,29 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "2026-12-09",
-   "aum_100m": 0.0,
+   "aum_100m": 4.0,
    "holders": null,
    "close": 0.0
+  },
+  {
+   "code": "00986A",
+   "name": "主動台新龍頭成長",
+   "issuer": "台新",
+   "kind": "equity",
+   "listing_date": "2025-08-27",
+   "aum_100m": 4.0,
+   "holders": 4429.0,
+   "close": 12.55
+  },
+  {
+   "code": "00419A",
+   "name": "主動施羅德AI台股",
+   "issuer": "施羅德",
+   "kind": "equity",
+   "listing_date": "2026-11-26",
+   "aum_100m": 3.0,
+   "holders": 1318.0,
+   "close": 10.39
   },
   {
    "code": "00423A",
