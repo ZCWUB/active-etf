@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:48:23+08:00",
+ "updated_at": "2026-12-10T13:00:46+08:00",
  "source": "TWSE ETF e添富",
  "count": 51,
  "funds": [
@@ -229,9 +229,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 65.50612530000001,
+   "aum_100m": 66.1505817,
    "holders": null,
-   "close": 15.99
+   "close": 16.1
   },
   {
    "code": "00416A",
@@ -259,9 +259,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 46.4369832,
+   "aum_100m": 46.4814868,
    "holders": null,
-   "close": 10.11
+   "close": 10.12
   },
   {
    "code": "00996A",
@@ -279,9 +279,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 42.994378,
+   "aum_100m": 42.6143172,
    "holders": null,
-   "close": 8.94
+   "close": 8.96
   },
   {
    "code": "00401A",
@@ -339,9 +339,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 19.018794249000003,
+   "aum_100m": 19.046233079999997,
    "holders": null,
-   "close": 19.57
+   "close": 19.63
   },
   {
    "code": "00986D",
@@ -349,9 +349,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 18.9673995,
+   "aum_100m": 18.9938349,
    "holders": null,
-   "close": 14.3
+   "close": 14.35
   },
   {
    "code": "00987A",
@@ -389,9 +389,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 11.1343232,
+   "aum_100m": 11.1565696,
    "holders": null,
-   "close": 9.96
+   "close": 10.01
   },
   {
    "code": "00983D",
@@ -439,9 +439,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 5.8757092,
+   "aum_100m": 5.8874138,
    "holders": null,
-   "close": 10.02
+   "close": 10.05
   },
   {
    "code": "00420A",
@@ -499,9 +499,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 2.8475614719999998,
+   "aum_100m": 2.83108896,
    "holders": null,
-   "close": 9.98
+   "close": 10.0
   },
   {
    "code": "00425A",
@@ -509,9 +509,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 2.8031209360000005,
+   "aum_100m": 2.78266142,
    "holders": null,
-   "close": 9.99
+   "close": 9.98
   }
  ]
 }
