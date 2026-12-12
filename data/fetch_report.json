@@ -1,69 +1,69 @@
 {
- "ran_at": "2026-12-11T15:10:07+08:00",
+ "ran_at": "2026-12-12T11:23:02+08:00",
  "ok": [
   {
    "code": "00403A",
    "issuer": "統一",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 50,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00411A",
    "issuer": "統一",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "holdings": 30,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00981A",
    "issuer": "統一",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 51,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00987D",
    "issuer": "統一",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "holdings": 3,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00988A",
    "issuer": "統一",
-   "as_of": "2026-12-09",
-   "holdings": 32,
+   "as_of": "2026-12-10",
+   "holdings": 31,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00415A",
    "issuer": "群益",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 50,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00982A",
    "issuer": "群益",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 56,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00992A",
    "issuer": "群益",
-   "as_of": "2026-12-10",
-   "holdings": 45,
+   "as_of": "2026-12-11",
+   "holdings": 43,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00997A",
@@ -71,7 +71,7 @@
    "as_of": "2026-12-10",
    "holdings": 42,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00990A",
@@ -79,55 +79,15 @@
    "as_of": "2026-12-10",
    "holdings": 38,
    "basis": "fund",
-   "changed": true
-  },
-  {
-   "code": "00409A",
-   "issuer": "復華",
-   "as_of": "2026-12-10",
-   "holdings": 50,
-   "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00418A",
-   "issuer": "復華",
-   "as_of": "2026-12-10",
-   "holdings": 36,
-   "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00986D",
-   "issuer": "復華",
-   "as_of": "2026-12-10",
-   "holdings": 23,
-   "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00991A",
-   "issuer": "復華",
-   "as_of": "2026-12-10",
-   "holdings": 51,
-   "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00998A",
-   "issuer": "復華",
-   "as_of": "2026-12-10",
-   "holdings": 46,
-   "basis": "fund",
    "changed": false
   },
   {
    "code": "00406A",
    "issuer": "中國信託",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 57,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00981D",
@@ -148,18 +108,18 @@
   {
    "code": "00995A",
    "issuer": "中國信託",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 58,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00405A",
    "issuer": "富邦",
-   "as_of": "2026-12-10",
-   "holdings": 37,
+   "as_of": "2026-12-11",
+   "holdings": 36,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00982D",
@@ -180,66 +140,34 @@
   {
    "code": "00407A",
    "issuer": "凱基",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 50,
    "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00420A",
-   "issuer": "野村",
-   "as_of": "2026-12-10",
-   "holdings": 29,
-   "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00980A",
-   "issuer": "野村",
-   "as_of": "2026-12-10",
-   "holdings": 48,
-   "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00985A",
-   "issuer": "野村",
-   "as_of": "2026-12-10",
-   "holdings": 50,
-   "basis": "fund",
-   "changed": false
-  },
-  {
-   "code": "00999A",
-   "issuer": "野村",
-   "as_of": "2026-12-10",
-   "holdings": 60,
-   "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00404A",
    "issuer": "聯博",
-   "as_of": "2026-12-10",
-   "holdings": 53,
+   "as_of": "2026-12-11",
+   "holdings": 51,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00984D",
    "issuer": "聯博",
-   "as_of": "2026-12-09",
-   "holdings": 376,
+   "as_of": "2026-12-10",
+   "holdings": 378,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00401A",
    "issuer": "摩根",
-   "as_of": "2026-12-10",
-   "holdings": 55,
+   "as_of": "2026-12-11",
+   "holdings": 56,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00421A",
@@ -260,10 +188,10 @@
   {
    "code": "00410A",
    "issuer": "永豐",
-   "as_of": "2026-12-10",
-   "holdings": 18,
+   "as_of": "2026-12-11",
+   "holdings": 17,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00416A",
@@ -295,7 +223,7 @@
    "as_of": "2026-12-10",
    "holdings": 49,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00412A",
@@ -303,30 +231,65 @@
    "as_of": "2026-12-10",
    "holdings": 52,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00984A",
    "issuer": "安聯",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "holdings": 88,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00993A",
    "issuer": "安聯",
-   "as_of": "2026-12-10",
-   "holdings": 51,
+   "as_of": "2026-12-11",
+   "holdings": 50,
    "basis": "fund",
-   "changed": false
+   "changed": true
   }
  ],
  "failed": [
   {
+   "code": "00991A",
+   "issuer": "復華",
+   "error": "discover: fuhhwa fundList failed after 4 tries: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "code": "00409A",
+   "issuer": "復華",
+   "error": "discover: fuhhwa fundList failed after 4 tries: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "code": "00418A",
+   "issuer": "復華",
+   "error": "discover: fuhhwa fundList failed after 4 tries: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
    "code": "00400A",
    "issuer": "國泰",
    "error": "discover: cathay Fund/GetFundList failed after 4 tries: 403 Client Error: Forbidden for url: https://cwapi.cathaysite.com.tw/api/Fund/GetFundList?CurrentPage=1&PerPageCount=300&status=1"
+  },
+  {
+   "code": "00420A",
+   "issuer": "野村",
+   "error": "RuntimeError: nomura 00420A failed after 4 tries: 502 Server Error: Bad Gateway for url: https://www.nomurafunds.com.tw/API/ETFAPI/api/Fund/GetFundAssets"
+  },
+  {
+   "code": "00980A",
+   "issuer": "野村",
+   "error": "RuntimeError: nomura 00980A failed after 4 tries: 502 Server Error: Bad Gateway for url: https://www.nomurafunds.com.tw/API/ETFAPI/api/Fund/GetFundAssets"
+  },
+  {
+   "code": "00985A",
+   "issuer": "野村",
+   "error": "RuntimeError: nomura 00985A failed after 4 tries: 502 Server Error: Bad Gateway for url: https://www.nomurafunds.com.tw/API/ETFAPI/api/Fund/GetFundAssets"
+  },
+  {
+   "code": "00999A",
+   "issuer": "野村",
+   "error": "RuntimeError: nomura 00999A failed after 4 tries: 502 Server Error: Bad Gateway for url: https://www.nomurafunds.com.tw/API/ETFAPI/api/Fund/GetFundAssets"
   },
   {
    "code": "00996A",
