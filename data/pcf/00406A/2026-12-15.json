@@ -1,0 +1,536 @@
+{
+ "code": "00406A",
+ "issuer": "中國信託",
+ "fund_name": "中國信託台灣收益成長主動式ETF基金",
+ "as_of": "2026-12-15",
+ "basis": "fund",
+ "nav_total": 173257496433.0,
+ "fund_units": 29310562000.0,
+ "unit_size": null,
+ "holdings": [
+  {
+   "symbol": "2330",
+   "name": "台灣積體電路製造",
+   "market": "TW",
+   "shares": 8022000.0,
+   "weight": 9.25,
+   "market_value": 16044000000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2383",
+   "name": "台光電子材料",
+   "market": "TW",
+   "shares": 3280000.0,
+   "weight": 6.72,
+   "market_value": 11644000000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2454",
+   "name": "聯發科技",
+   "market": "TW",
+   "shares": 3368000.0,
+   "weight": 6.52,
+   "market_value": 11299640000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3017",
+   "name": "奇鋐科技",
+   "market": "TW",
+   "shares": 4242000.0,
+   "weight": 5.4,
+   "market_value": 9353610000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3653",
+   "name": "健策精密工業",
+   "market": "TW",
+   "shares": 1557000.0,
+   "weight": 4.31,
+   "market_value": 7473600000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3711",
+   "name": "日月光投資控股",
+   "market": "TW",
+   "shares": 14470000.0,
+   "weight": 4.03,
+   "market_value": 6981775000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6223",
+   "name": "旺矽科技",
+   "market": "TW",
+   "shares": 1685000.0,
+   "weight": 3.6,
+   "market_value": 6234500000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3443",
+   "name": "創意電子",
+   "market": "TW",
+   "shares": 991000.0,
+   "weight": 3.43,
+   "market_value": 5950955000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2345",
+   "name": "智邦科技",
+   "market": "TW",
+   "shares": 3617000.0,
+   "weight": 3.31,
+   "market_value": 5732945000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1303",
+   "name": "南亞塑膠工業",
+   "market": "TW",
+   "shares": 23028000.0,
+   "weight": 2.48,
+   "market_value": 4294722000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2308",
+   "name": "台達電子工業",
+   "market": "TW",
+   "shares": 4103000.0,
+   "weight": 2.18,
+   "market_value": 3770657000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2368",
+   "name": "金像電子",
+   "market": "TW",
+   "shares": 5513000.0,
+   "weight": 1.98,
+   "market_value": 3434599000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3665",
+   "name": "貿聯控股",
+   "market": "TW",
+   "shares": 2635800.0,
+   "weight": 1.87,
+   "market_value": 3242034000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3105",
+   "name": "穩懋半導體",
+   "market": "TW",
+   "shares": 4766000.0,
+   "weight": 1.38,
+   "market_value": 2387766000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2059",
+   "name": "川湖科技",
+   "market": "TW",
+   "shares": 425000.0,
+   "weight": 1.36,
+   "market_value": 2354500000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2303",
+   "name": "聯華電子",
+   "market": "TW",
+   "shares": 26068000.0,
+   "weight": 1.2,
+   "market_value": 2077619600.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6669",
+   "name": "緯穎科技服務",
+   "market": "TW",
+   "shares": 1371711.0,
+   "weight": 1.08,
+   "market_value": 1879244070.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3008",
+   "name": "大立光電",
+   "market": "TW",
+   "shares": 425000.0,
+   "weight": 0.95,
+   "market_value": 1646875000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6805",
+   "name": "富世達股份有限公司",
+   "market": "TW",
+   "shares": 1261000.0,
+   "weight": 0.93,
+   "market_value": 1607775000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5274",
+   "name": "信驊科技",
+   "market": "TW",
+   "shares": 145000.0,
+   "weight": 0.89,
+   "market_value": 1537000000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2882",
+   "name": "國泰金融控股",
+   "market": "TW",
+   "shares": 16906000.0,
+   "weight": 0.88,
+   "market_value": 1531683600.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1815",
+   "name": "富喬工業",
+   "market": "TW",
+   "shares": 14200000.0,
+   "weight": 0.81,
+   "market_value": 1398700000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4958",
+   "name": "臻鼎科技控股",
+   "market": "TW",
+   "shares": 5179000.0,
+   "weight": 0.81,
+   "market_value": 1395740500.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8996",
+   "name": "高力熱處理工業",
+   "market": "TW",
+   "shares": 1209000.0,
+   "weight": 0.77,
+   "market_value": 1329900000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3661",
+   "name": "世芯電子",
+   "market": "TW",
+   "shares": 320000.0,
+   "weight": 0.76,
+   "market_value": 1308800000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6515",
+   "name": "穎崴科技",
+   "market": "TW",
+   "shares": 438000.0,
+   "weight": 0.74,
+   "market_value": 1287720000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1326",
+   "name": "台灣化學纖維",
+   "market": "TW",
+   "shares": 22900000.0,
+   "weight": 0.72,
+   "market_value": 1250340000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6446",
+   "name": "藥華醫藥",
+   "market": "TW",
+   "shares": 1016000.0,
+   "weight": 0.71,
+   "market_value": 1229360000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1560",
+   "name": "中國砂輪企業",
+   "market": "TW",
+   "shares": 1888000.0,
+   "weight": 0.65,
+   "market_value": 1130912000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2886",
+   "name": "兆豐金融控股",
+   "market": "TW",
+   "shares": 23630000.0,
+   "weight": 0.64,
+   "market_value": 1110610000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4938",
+   "name": "和碩聯合科技",
+   "market": "TW",
+   "shares": 13800000.0,
+   "weight": 0.63,
+   "market_value": 1087440000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7769",
+   "name": "鴻勁",
+   "market": "TW",
+   "shares": 374000.0,
+   "weight": 0.56,
+   "market_value": 966790000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2885",
+   "name": "元大金融控股",
+   "market": "TW",
+   "shares": 16656000.0,
+   "weight": 0.53,
+   "market_value": 916080000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3264",
+   "name": "欣銓科技",
+   "market": "TW",
+   "shares": 6181000.0,
+   "weight": 0.5,
+   "market_value": 859159000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2887",
+   "name": "台新新光金融控股股份有限公司",
+   "market": "TW",
+   "shares": 28760000.0,
+   "weight": 0.49,
+   "market_value": 841230000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1519",
+   "name": "華城電機",
+   "market": "TW",
+   "shares": 1752000.0,
+   "weight": 0.49,
+   "market_value": 846216000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3231",
+   "name": "緯創資通",
+   "market": "TW",
+   "shares": 5800000.0,
+   "weight": 0.47,
+   "market_value": 817800000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6213",
+   "name": "聯茂電子",
+   "market": "TW",
+   "shares": 1821000.0,
+   "weight": 0.45,
+   "market_value": 779388000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2881",
+   "name": "富邦金融控股",
+   "market": "TW",
+   "shares": 6200000.0,
+   "weight": 0.42,
+   "market_value": 728500000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3167",
+   "name": "大量科技",
+   "market": "TW",
+   "shares": 1430000.0,
+   "weight": 0.41,
+   "market_value": 712855000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6715",
+   "name": "嘉基科技",
+   "market": "TW",
+   "shares": 3054000.0,
+   "weight": 0.39,
+   "market_value": 667299000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3529",
+   "name": "力旺電子",
+   "market": "TW",
+   "shares": 200000.0,
+   "weight": 0.37,
+   "market_value": 643000000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2884",
+   "name": "玉山金融控股",
+   "market": "TW",
+   "shares": 17036000.0,
+   "weight": 0.37,
+   "market_value": 640553600.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6510",
+   "name": "中華精測科技",
+   "market": "TW",
+   "shares": 275000.0,
+   "weight": 0.32,
+   "market_value": 561000000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8358",
+   "name": "金居開發",
+   "market": "TW",
+   "shares": 2353000.0,
+   "weight": 0.32,
+   "market_value": 561190500.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2382",
+   "name": "廣達電腦",
+   "market": "TW",
+   "shares": 2054000.0,
+   "weight": 0.31,
+   "market_value": 530959000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2317",
+   "name": "鴻海精密工業",
+   "market": "TW",
+   "shares": 2345000.0,
+   "weight": 0.28,
+   "market_value": 483070000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3491",
+   "name": "昇達科技",
+   "market": "TW",
+   "shares": 330000.0,
+   "weight": 0.27,
+   "market_value": 471900000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6285",
+   "name": "啟碁科技",
+   "market": "TW",
+   "shares": 1825000.0,
+   "weight": 0.22,
+   "market_value": 385987500.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2890",
+   "name": "永豐金融控股",
+   "market": "TW",
+   "shares": 10300000.0,
+   "weight": 0.21,
+   "market_value": 367195000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2360",
+   "name": "致茂電子",
+   "market": "TW",
+   "shares": 261000.0,
+   "weight": 0.14,
+   "market_value": 245601000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2610",
+   "name": "中華航空",
+   "market": "TW",
+   "shares": 9500000.0,
+   "weight": 0.12,
+   "market_value": 204250000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1727",
+   "name": "臺灣中華化學工業",
+   "market": "TW",
+   "shares": 1800000.0,
+   "weight": 0.06,
+   "market_value": 104580000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2395",
+   "name": "研華",
+   "market": "TW",
+   "shares": 121000.0,
+   "weight": 0.05,
+   "market_value": 79860000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4770",
+   "name": "上品綜合工業股份有限公司",
+   "market": "TW",
+   "shares": 370000.0,
+   "weight": 0.05,
+   "market_value": 85100000.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8150",
+   "name": "南茂科技",
+   "market": "TW",
+   "shares": 1251000.0,
+   "weight": 0.04,
+   "market_value": 74934900.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TX",
+   "name": "臺股期貨",
+   "market": "TW",
+   "shares": 4970.0,
+   "weight": 20.73,
+   "market_value": null,
+   "kind": "future"
+  },
+  {
+   "symbol": "TX",
+   "name": "臺股期貨",
+   "market": "TW",
+   "shares": 830.0,
+   "weight": 3.45,
+   "market_value": null,
+   "kind": "future"
+  }
+ ],
+ "source": "ctbcinvestments.com.tw / 投資組合",
+ "fetched_at": "2026-12-15T19:24:55+08:00"
+}

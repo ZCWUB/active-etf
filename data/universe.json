@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:33:20+08:00",
+ "updated_at": "2026-12-15T19:21:59+08:00",
  "source": "TWSE ETF e添富",
  "count": 51,
  "funds": [
@@ -219,7 +219,7 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 63.4829097,
+   "aum_100m": 63.5243206,
    "holders": null,
    "close": 15.38
   },
@@ -259,7 +259,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 46.435148,
+   "aum_100m": 46.375504,
    "holders": null,
    "close": 10.11
   },
@@ -279,7 +279,7 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 41.56915,
+   "aum_100m": 41.426627200000006,
    "holders": null,
    "close": 8.7
   },
@@ -349,7 +349,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 18.666362188999997,
+   "aum_100m": 18.676427631,
    "holders": null,
    "close": 19.65
   },
@@ -369,7 +369,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 11.385932,
+   "aum_100m": 11.4084784,
    "holders": null,
    "close": 10.05
   },
@@ -439,7 +439,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 5.6919368,
+   "aum_100m": 5.7031414,
    "holders": null,
    "close": 10.16
   },
@@ -489,7 +489,7 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 2.74149664,
+   "aum_100m": 2.735854592,
    "holders": null,
    "close": 9.75
   },
@@ -499,7 +499,7 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 2.7400142,
+   "aum_100m": 2.73374255,
    "holders": null,
    "close": 9.84
   },
