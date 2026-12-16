@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-16T14:58:41+08:00",
+ "updated_at": "2026-12-17T03:54:37+08:00",
  "source": "TWSE ETF e添富商品頁（績效來源：全曜財經資訊）",
  "funds": {
   "00981A": {
    "manager": "陳釧瑤",
-   "aum_100m": 2342.9,
+   "aum_100m": 2414.0,
    "holders_10k": 103.43,
    "performance": {
     "d1": 4.75,
@@ -37,7 +37,7 @@
   },
   "00406A": {
    "manager": "張書廷",
-   "aum_100m": 1732.57,
+   "aum_100m": 1852.04,
    "holders_10k": 72.82,
    "performance": {
     "d1": 4.05,
@@ -70,7 +70,7 @@
   },
   "00403A": {
    "manager": "張哲瑋",
-   "aum_100m": 1046.99,
+   "aum_100m": 1080.98,
    "holders_10k": 80.35,
    "performance": {
     "d1": 3.73,
@@ -86,7 +86,7 @@
   },
   "00991A": {
    "manager": "呂宏宇",
-   "aum_100m": 491.33,
+   "aum_100m": 511.8,
    "holders_10k": 32.19,
    "performance": {
     "d1": 4.75,
@@ -107,7 +107,7 @@
   },
   "00982A": {
    "manager": "陳沅易",
-   "aum_100m": 355.76,
+   "aum_100m": 371.06,
    "holders_10k": 18.23,
    "performance": {
     "d1": 4.25,
@@ -140,7 +140,7 @@
   },
   "00992A": {
    "manager": "陳朝政",
-   "aum_100m": 352.91,
+   "aum_100m": 370.24,
    "holders_10k": 20.73,
    "performance": {
     "d1": 5.04,
@@ -165,7 +165,7 @@
   },
   "00988A": {
    "manager": "陳意婷",
-   "aum_100m": 339.51,
+   "aum_100m": 341.66,
    "holders_10k": 20.73,
    "performance": {
     "d1": 3.46,
@@ -181,7 +181,7 @@
   },
   "00400A": {
    "manager": "梁恩溢",
-   "aum_100m": 254.55,
+   "aum_100m": 264.62,
    "holders_10k": 14.74,
    "performance": {
     "d1": 4.77,
@@ -214,7 +214,7 @@
   },
   "00990A": {
    "manager": "吳昭豪",
-   "aum_100m": 250.38,
+   "aum_100m": 250.1,
    "holders_10k": 11.07,
    "performance": {
     "d1": 1.97,
@@ -230,7 +230,7 @@
   },
   "00985A": {
    "manager": "林浩詳",
-   "aum_100m": 226.41,
+   "aum_100m": 236.78,
    "holders_10k": 15.31,
    "performance": {
     "d1": 4.57,
@@ -251,7 +251,7 @@
   },
   "00407A": {
    "manager": "趙偉志",
-   "aum_100m": 170.81,
+   "aum_100m": 178.21,
    "holders_10k": 11.42,
    "performance": {
     "d1": 4.94,
@@ -267,7 +267,7 @@
   },
   "00405A": {
    "manager": "高日告欣",
-   "aum_100m": 166.35,
+   "aum_100m": 173.3,
    "holders_10k": 12.82,
    "performance": {
     "d1": 4.44,
@@ -283,7 +283,7 @@
   },
   "00980A": {
    "manager": "游景德",
-   "aum_100m": 137.06,
+   "aum_100m": 142.99,
    "holders_10k": 7.43,
    "performance": {
     "d1": 4.52,
@@ -316,7 +316,7 @@
   },
   "00984D": {
    "manager": "陳俊憲",
-   "aum_100m": 112.36,
+   "aum_100m": 112.15,
    "holders_10k": 1.54,
    "performance": {
     "d1": 0.21,
@@ -349,7 +349,7 @@
   },
   "00415A": {
    "manager": "許育誌",
-   "aum_100m": 99.78,
+   "aum_100m": 104.54,
    "holders_10k": 6.09,
    "performance": {
     "d1": 5.12,
@@ -365,7 +365,7 @@
   },
   "00409A": {
    "manager": "胡家菱",
-   "aum_100m": 95.42,
+   "aum_100m": 96.16,
    "holders_10k": 5.38,
    "performance": {
     "d1": 2.86,
@@ -381,7 +381,7 @@
   },
   "00997A": {
    "manager": "吳承恕",
-   "aum_100m": 85.26,
+   "aum_100m": 84.83,
    "holders_10k": 5.99,
    "performance": {
     "d1": 0.58,
@@ -402,7 +402,7 @@
   },
   "00999A": {
    "manager": "游景德",
-   "aum_100m": 82.53,
+   "aum_100m": 83.77,
    "holders_10k": 8.28,
    "performance": {
     "d1": 3.15,
@@ -427,7 +427,7 @@
   },
   "00984A": {
    "manager": "廖本隆",
-   "aum_100m": 80.52,
+   "aum_100m": 82.43,
    "holders_10k": 6.79,
    "performance": {
     "d1": 2.43,
@@ -460,7 +460,7 @@
   },
   "00418A": {
    "manager": "戎宜蘋",
-   "aum_100m": 69.94,
+   "aum_100m": 72.64,
    "holders_10k": 2.94,
    "performance": {
     "d1": 4.44,
@@ -476,7 +476,7 @@
   },
   "00993A": {
    "manager": "郭勁甫",
-   "aum_100m": 65.24,
+   "aum_100m": 68.12,
    "holders_10k": 4.38,
    "performance": {
     "d1": 4.62,
@@ -490,9 +490,16 @@
    },
    "dividends": []
   },
+  "00998A": {
+   "manager": null,
+   "aum_100m": null,
+   "holders_10k": null,
+   "performance": {},
+   "dividends": []
+  },
   "00412A": {
    "manager": "蕭惠中",
-   "aum_100m": 63.45,
+   "aum_100m": 62.21,
    "holders_10k": 3.8,
    "performance": {
     "d1": 2.73,
@@ -506,16 +513,9 @@
    },
    "dividends": []
   },
-  "00998A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
   "00416A": {
    "manager": "沈建宏",
-   "aum_100m": 57.64,
+   "aum_100m": 60.06,
    "holders_10k": 2.72,
    "performance": {
     "d1": 4.68,
@@ -531,7 +531,7 @@
   },
   "00402A": {
    "manager": "洪華珍",
-   "aum_100m": 46.6,
+   "aum_100m": 46.47,
    "holders_10k": 3.73,
    "performance": {
     "d1": 0.12,
@@ -552,16 +552,9 @@
    "performance": {},
    "dividends": []
   },
-  "00411A": {
-   "manager": null,
-   "aum_100m": null,
-   "holders_10k": null,
-   "performance": {},
-   "dividends": []
-  },
   "00996A": {
    "manager": "王仲良",
-   "aum_100m": 41.05,
+   "aum_100m": 42.85,
    "holders_10k": 3.28,
    "performance": {
     "d1": 4.39,
@@ -580,9 +573,16 @@
     }
    ]
   },
+  "00411A": {
+   "manager": null,
+   "aum_100m": null,
+   "holders_10k": null,
+   "performance": {},
+   "dividends": []
+  },
   "00401A": {
    "manager": "沈馨",
-   "aum_100m": 39.73,
+   "aum_100m": 41.08,
    "holders_10k": 2.27,
    "performance": {
     "d1": 3.02,
@@ -615,7 +615,7 @@
   },
   "00404A": {
    "manager": "黃靜怡",
-   "aum_100m": 34.07,
+   "aum_100m": 33.59,
    "holders_10k": 2.93,
    "performance": {
     "d1": 2.16,
@@ -640,7 +640,7 @@
   },
   "00995A": {
    "manager": "林奕邦",
-   "aum_100m": 32.15,
+   "aum_100m": 33.59,
    "holders_10k": 2.33,
    "performance": {
     "d1": 5.11,
@@ -665,7 +665,7 @@
   },
   "00994A": {
    "manager": "張正中",
-   "aum_100m": 23.92,
+   "aum_100m": 24.86,
    "holders_10k": 2.47,
    "performance": {
     "d1": 3.86,
@@ -690,7 +690,7 @@
   },
   "00410A": {
    "manager": "周力行",
-   "aum_100m": 18.61,
+   "aum_100m": 19.37,
    "holders_10k": 1.46,
    "performance": {
     "d1": 4.1,
@@ -720,7 +720,7 @@
   },
   "00987A": {
    "manager": "魏永祥",
-   "aum_100m": 15.82,
+   "aum_100m": 16.32,
    "holders_10k": 1.59,
    "performance": {
     "d1": 3.94,
@@ -728,6 +728,22 @@
     "m1": -14.36,
     "m3": -30.34,
     "m6": -35.79,
+    "y1": 0.0,
+    "y3": 0.0,
+    "y5": 0.0
+   },
+   "dividends": []
+  },
+  "00413A": {
+   "manager": "郭明玉",
+   "aum_100m": 11.62,
+   "holders_10k": 0.67,
+   "performance": {
+    "d1": 4.72,
+    "w1": -5.15,
+    "m1": -11.54,
+    "m3": 0.0,
+    "m6": 0.0,
     "y1": 0.0,
     "y3": 0.0,
     "y5": 0.0
@@ -743,7 +759,7 @@
   },
   "00408A": {
    "manager": "張正中",
-   "aum_100m": 10.92,
+   "aum_100m": 11.24,
    "holders_10k": 0.93,
    "performance": {
     "d1": 3.83,
@@ -762,25 +778,9 @@
     }
    ]
   },
-  "00413A": {
-   "manager": "郭明玉",
-   "aum_100m": 11.1,
-   "holders_10k": 0.67,
-   "performance": {
-    "d1": 4.72,
-    "w1": -5.15,
-    "m1": -11.54,
-    "m3": 0.0,
-    "m6": 0.0,
-    "y1": 0.0,
-    "y3": 0.0,
-    "y5": 0.0
-   },
-   "dividends": []
-  },
   "00983D": {
    "manager": "游陳達",
-   "aum_100m": 8.78,
+   "aum_100m": 8.8,
    "holders_10k": 0.36,
    "performance": {
     "d1": 0.0,
@@ -813,7 +813,7 @@
   },
   "00989A": {
    "manager": "蓋欣聖",
-   "aum_100m": 8.61,
+   "aum_100m": 8.66,
    "holders_10k": 0.61,
    "performance": {
     "d1": 0.93,
@@ -829,7 +829,7 @@
   },
   "00983A": {
    "manager": "唐祖蔭、王建武",
-   "aum_100m": 7.61,
+   "aum_100m": 7.66,
    "holders_10k": 0.8,
    "performance": {
     "d1": 1.11,
@@ -845,7 +845,7 @@
   },
   "00982D": {
    "manager": "黃詩紋",
-   "aum_100m": 6.23,
+   "aum_100m": 6.24,
    "holders_10k": 0.26,
    "performance": {
     "d1": 0.1,
@@ -885,7 +885,7 @@
   },
   "00420A": {
    "manager": "王柏強",
-   "aum_100m": 4.93,
+   "aum_100m": 4.82,
    "holders_10k": 0.33,
    "performance": {
     "d1": 3.32,
@@ -917,7 +917,7 @@
   },
   "00421A": {
    "manager": "吳昱聰",
-   "aum_100m": 3.42,
+   "aum_100m": 3.3,
    "holders_10k": 0.05,
    "performance": {
     "d1": -0.94,
@@ -933,7 +933,7 @@
   },
   "00422A": {
    "manager": "吳昱聰",
-   "aum_100m": 3.34,
+   "aum_100m": 3.31,
    "holders_10k": 0.04,
    "performance": {
     "d1": -0.93,
@@ -963,7 +963,7 @@
   },
   "00419A": {
    "manager": "游信凱",
-   "aum_100m": 2.27,
+   "aum_100m": 2.37,
    "holders_10k": 0.14,
    "performance": {
     "d1": 4.52,
