@@ -315,21 +315,21 @@
    "kind": "stock"
   },
   {
-   "symbol": "SWKS",
-   "name": "SKYWORKS SOLUTIONS INC",
-   "market": "TW",
-   "shares": 3786.0,
-   "weight": 1.1065,
-   "market_value": 9585182.0,
-   "kind": "stock"
-  },
-  {
    "symbol": "HUBS",
    "name": "HUBSPOT INC",
    "market": "TW",
    "shares": 1776.0,
    "weight": 1.1065,
    "market_value": 9584584.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SWKS",
+   "name": "SKYWORKS SOLUTIONS INC",
+   "market": "TW",
+   "shares": 3786.0,
+   "weight": 1.1065,
+   "market_value": 9585182.0,
    "kind": "stock"
   },
   {
@@ -577,5 +577,5 @@
   }
  ],
  "source": "am.jpmorgan.com / 申購買回清單",
- "fetched_at": "2026-12-17T03:55:27+08:00"
+ "fetched_at": "2026-12-17T06:12:09+08:00"
 }
