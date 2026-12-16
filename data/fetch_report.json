@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-16T12:46:54+08:00",
+ "ran_at": "2026-12-16T15:02:03+08:00",
  "ok": [
   {
    "code": "00403A",
@@ -76,10 +76,10 @@
   {
    "code": "00990A",
    "issuer": "元大",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "holdings": 30,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00409A",
@@ -87,7 +87,7 @@
    "as_of": "2026-12-15",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00418A",
@@ -103,7 +103,7 @@
    "as_of": "2026-12-15",
    "holdings": 21,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00991A",
@@ -119,7 +119,7 @@
    "as_of": "2026-12-15",
    "holdings": 44,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00406A",
@@ -135,7 +135,7 @@
    "as_of": "2026-12-15",
    "holdings": 104,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00983A",
@@ -143,7 +143,7 @@
    "as_of": "2026-12-15",
    "holdings": 40,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00995A",
@@ -167,7 +167,7 @@
    "as_of": "2026-12-15",
    "holdings": 64,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00983D",
@@ -175,7 +175,7 @@
    "as_of": "2026-12-15",
    "holdings": 79,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00407A",
@@ -191,7 +191,7 @@
    "as_of": "2026-12-15",
    "holdings": 27,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00980A",
@@ -247,7 +247,7 @@
    "as_of": "2026-12-15",
    "holdings": 125,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00989A",
@@ -255,7 +255,7 @@
    "as_of": "2026-12-15",
    "holdings": 63,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00410A",
@@ -271,7 +271,7 @@
    "as_of": "2026-12-15",
    "holdings": 28,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00986A",
@@ -279,7 +279,7 @@
    "as_of": "2026-12-14",
    "holdings": 32,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00987A",
@@ -287,23 +287,23 @@
    "as_of": "2026-12-15",
    "holdings": 20,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00402A",
    "issuer": "安聯",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "holdings": 46,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00412A",
    "issuer": "安聯",
-   "as_of": "2026-12-14",
-   "holdings": 51,
+   "as_of": "2026-12-15",
+   "holdings": 50,
    "basis": "fund",
-   "changed": false
+   "changed": true
   },
   {
    "code": "00984A",

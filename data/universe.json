@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:43:22+08:00",
+ "updated_at": "2026-12-16T14:57:35+08:00",
  "source": "TWSE ETF e添富",
  "count": 51,
  "funds": [
@@ -11,7 +11,7 @@
    "listing_date": "2025-05-27",
    "aum_100m": 2343.0,
    "holders": 1034303.0,
-   "close": 19.3
+   "close": 20.05
   },
   {
    "code": "00406A",
@@ -21,7 +21,7 @@
    "listing_date": "2026-06-11",
    "aum_100m": 1733.0,
    "holders": 728174.0,
-   "close": 5.92
+   "close": 6.16
   },
   {
    "code": "00403A",
@@ -31,7 +31,7 @@
    "listing_date": "2026-05-12",
    "aum_100m": 1047.0,
    "holders": 803506.0,
-   "close": 7.24
+   "close": 7.51
   },
   {
    "code": "00991A",
@@ -41,7 +41,7 @@
    "listing_date": "2025-12-18",
    "aum_100m": 491.0,
    "holders": 321927.0,
-   "close": 10.73
+   "close": 11.24
   },
   {
    "code": "00982A",
@@ -51,7 +51,7 @@
    "listing_date": "2025-05-22",
    "aum_100m": 356.0,
    "holders": 182279.0,
-   "close": 14.58
+   "close": 15.2
   },
   {
    "code": "00992A",
@@ -61,7 +61,7 @@
    "listing_date": "2025-12-30",
    "aum_100m": 353.0,
    "holders": 207282.0,
-   "close": 11.11
+   "close": 11.67
   },
   {
    "code": "00988A",
@@ -71,7 +71,7 @@
    "listing_date": "2025-11-05",
    "aum_100m": 340.0,
    "holders": 207327.0,
-   "close": 12.14
+   "close": 12.56
   },
   {
    "code": "00400A",
@@ -81,7 +81,7 @@
    "listing_date": "2026-04-09",
    "aum_100m": 255.0,
    "holders": 147426.0,
-   "close": 10.07
+   "close": 10.55
   },
   {
    "code": "00990A",
@@ -91,7 +91,7 @@
    "listing_date": "2025-12-22",
    "aum_100m": 250.0,
    "holders": 110731.0,
-   "close": 12.21
+   "close": 12.45
   },
   {
    "code": "00985A",
@@ -101,7 +101,7 @@
    "listing_date": "2025-07-21",
    "aum_100m": 226.0,
    "holders": 153051.0,
-   "close": 15.55
+   "close": 16.26
   },
   {
    "code": "00407A",
@@ -111,7 +111,7 @@
    "listing_date": "2026-06-24",
    "aum_100m": 171.0,
    "holders": 114213.0,
-   "close": 6.48
+   "close": 6.8
   },
   {
    "code": "00405A",
@@ -121,7 +121,7 @@
    "listing_date": "2026-06-09",
    "aum_100m": 166.0,
    "holders": 128201.0,
-   "close": 5.86
+   "close": 6.12
   },
   {
    "code": "00980A",
@@ -131,7 +131,7 @@
    "listing_date": "2025-05-05",
    "aum_100m": 137.0,
    "holders": 74320.0,
-   "close": 15.94
+   "close": 16.66
   },
   {
    "code": "00984D",
@@ -141,7 +141,7 @@
    "listing_date": "2026-02-04",
    "aum_100m": 112.0,
    "holders": 15355.0,
-   "close": 9.52
+   "close": 9.54
   },
   {
    "code": "00415A",
@@ -151,7 +151,7 @@
    "listing_date": "2026-10-20",
    "aum_100m": 100.0,
    "holders": 60906.0,
-   "close": 6.25
+   "close": 6.57
   },
   {
    "code": "00409A",
@@ -161,7 +161,7 @@
    "listing_date": "2026-09-02",
    "aum_100m": 95.0,
    "holders": 53823.0,
-   "close": 6.64
+   "close": 6.83
   },
   {
    "code": "00997A",
@@ -171,7 +171,7 @@
    "listing_date": "2026-04-14",
    "aum_100m": 85.0,
    "holders": 59872.0,
-   "close": 8.67
+   "close": 8.72
   },
   {
    "code": "00999A",
@@ -181,7 +181,7 @@
    "listing_date": "2026-05-05",
    "aum_100m": 83.0,
    "holders": 82772.0,
-   "close": 7.77
+   "close": 7.87
   },
   {
    "code": "00984A",
@@ -191,7 +191,7 @@
    "listing_date": "2025-07-14",
    "aum_100m": 81.0,
    "holders": 67927.0,
-   "close": 11.13
+   "close": 11.4
   },
   {
    "code": "00418A",
@@ -201,7 +201,7 @@
    "listing_date": "2026-11-11",
    "aum_100m": 70.0,
    "holders": 29383.0,
-   "close": 7.43
+   "close": 7.76
   },
   {
    "code": "00993A",
@@ -211,7 +211,7 @@
    "listing_date": "2026-02-03",
    "aum_100m": 65.0,
    "holders": 43822.0,
-   "close": 8.45
+   "close": 8.84
   },
   {
    "code": "00412A",
@@ -221,7 +221,7 @@
    "listing_date": "2026-10-13",
    "aum_100m": 63.0,
    "holders": 38043.0,
-   "close": 6.6
+   "close": 6.78
   },
   {
    "code": "00998A",
@@ -229,9 +229,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 62.11635,
+   "aum_100m": 61.9921173,
    "holders": null,
-   "close": 15.08
+   "close": 15.17
   },
   {
    "code": "00416A",
@@ -241,7 +241,7 @@
    "listing_date": "2026-11-03",
    "aum_100m": 58.0,
    "holders": 27237.0,
-   "close": 7.05
+   "close": 7.38
   },
   {
    "code": "00402A",
@@ -251,7 +251,7 @@
    "listing_date": "2026-06-09",
    "aum_100m": 47.0,
    "holders": 37275.0,
-   "close": 8.37
+   "close": 8.38
   },
   {
    "code": "00981D",
@@ -259,7 +259,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 46.0502148,
+   "aum_100m": 45.957996,
    "holders": null,
    "close": 10.03
   },
@@ -269,9 +269,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 42.4242868,
+   "aum_100m": 42.281764,
    "holders": null,
-   "close": 8.96
+   "close": 9.01
   },
   {
    "code": "00996A",
@@ -281,7 +281,7 @@
    "listing_date": "2026-03-25",
    "aum_100m": 41.0,
    "holders": 32750.0,
-   "close": 8.43
+   "close": 8.8
   },
   {
    "code": "00401A",
@@ -291,7 +291,7 @@
    "listing_date": "2026-04-10",
    "aum_100m": 40.0,
    "holders": 22730.0,
-   "close": 10.27
+   "close": 10.58
   },
   {
    "code": "00404A",
@@ -301,7 +301,7 @@
    "listing_date": "2026-06-09",
    "aum_100m": 34.0,
    "holders": 29259.0,
-   "close": 7.24
+   "close": 7.09
   },
   {
    "code": "00995A",
@@ -311,7 +311,7 @@
    "listing_date": "2026-01-22",
    "aum_100m": 32.0,
    "holders": 23298.0,
-   "close": 10.95
+   "close": 11.51
   },
   {
    "code": "00994A",
@@ -321,7 +321,7 @@
    "listing_date": "2026-01-07",
    "aum_100m": 24.0,
    "holders": 24682.0,
-   "close": 10.87
+   "close": 11.29
   },
   {
    "code": "00410A",
@@ -331,7 +331,7 @@
    "listing_date": "2026-08-03",
    "aum_100m": 19.0,
    "holders": 14592.0,
-   "close": 9.02
+   "close": 9.39
   },
   {
    "code": "00986D",
@@ -339,9 +339,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 18.7845411,
+   "aum_100m": 18.7715234,
    "holders": null,
-   "close": 14.44
+   "close": 14.43
   },
   {
    "code": "00980D",
@@ -349,9 +349,9 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 18.554217972,
+   "aum_100m": 18.562289317,
    "holders": null,
-   "close": 19.54
+   "close": 19.55
   },
   {
    "code": "00987A",
@@ -361,7 +361,7 @@
    "listing_date": "2025-12-30",
    "aum_100m": 16.0,
    "holders": 15853.0,
-   "close": 10.67
+   "close": 11.09
   },
   {
    "code": "00985D",
@@ -369,7 +369,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 11.3182928,
+   "aum_100m": 11.329566,
    "holders": null,
    "close": 9.99
   },
@@ -381,7 +381,7 @@
    "listing_date": "2026-07-15",
    "aum_100m": 11.0,
    "holders": 9251.0,
-   "close": 6.79
+   "close": 7.05
   },
   {
    "code": "00413A",
@@ -391,7 +391,7 @@
    "listing_date": "2026-11-11",
    "aum_100m": 11.0,
    "holders": 6654.0,
-   "close": 8.27
+   "close": 8.66
   },
   {
    "code": "00983D",
@@ -401,7 +401,7 @@
    "listing_date": "2025-10-14",
    "aum_100m": 9.0,
    "holders": 3580.0,
-   "close": 9.98
+   "close": 9.91
   },
   {
    "code": "00989A",
@@ -411,7 +411,7 @@
    "listing_date": "2025-10-22",
    "aum_100m": 9.0,
    "holders": 6108.0,
-   "close": 14.99
+   "close": 15.13
   },
   {
    "code": "00983A",
@@ -421,7 +421,7 @@
    "listing_date": "2025-06-18",
    "aum_100m": 8.0,
    "holders": 7995.0,
-   "close": 10.78
+   "close": 10.9
   },
   {
    "code": "00982D",
@@ -431,7 +431,7 @@
    "listing_date": "2025-10-14",
    "aum_100m": 6.0,
    "holders": 2563.0,
-   "close": 9.68
+   "close": 9.63
   },
   {
    "code": "00987D",
@@ -439,7 +439,7 @@
    "issuer": "",
    "kind": "bond",
    "listing_date": "",
-   "aum_100m": 5.6919368,
+   "aum_100m": 5.7031414,
    "holders": null,
    "close": 10.16
   },
@@ -451,7 +451,7 @@
    "listing_date": "2026-11-19",
    "aum_100m": 5.0,
    "holders": 3251.0,
-   "close": 9.35
+   "close": 9.66
   },
   {
    "code": "00986A",
@@ -461,7 +461,7 @@
    "listing_date": "2025-08-27",
    "aum_100m": 4.0,
    "holders": 4405.0,
-   "close": 12.25
+   "close": 12.33
   },
   {
    "code": "00421A",
@@ -471,7 +471,7 @@
    "listing_date": "2026-12-09",
    "aum_100m": 3.0,
    "holders": 527.0,
-   "close": 9.61
+   "close": 9.52
   },
   {
    "code": "00422A",
@@ -481,7 +481,7 @@
    "listing_date": "2026-12-09",
    "aum_100m": 3.0,
    "holders": 391.0,
-   "close": 9.69
+   "close": 9.6
   },
   {
    "code": "00423A",
@@ -489,9 +489,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 2.9045953439999996,
+   "aum_100m": 2.8996176160000005,
    "holders": null,
-   "close": 9.69
+   "close": 9.71
   },
   {
    "code": "00425A",
@@ -499,9 +499,9 @@
    "issuer": "",
    "kind": "equity",
    "listing_date": "",
-   "aum_100m": 2.740961916,
+   "aum_100m": 2.73639058,
    "holders": null,
-   "close": 9.86
+   "close": 9.9
   },
   {
    "code": "00419A",
@@ -511,7 +511,7 @@
    "listing_date": "2026-11-26",
    "aum_100m": 2.0,
    "holders": 1435.0,
-   "close": 9.29
+   "close": 9.71
   }
  ]
 }
