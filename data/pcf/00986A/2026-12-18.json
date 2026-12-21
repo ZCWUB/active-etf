@@ -1,0 +1,311 @@
+{
+ "code": "00986A",
+ "issuer": "台新",
+ "fund_name": "",
+ "as_of": "2026-12-18",
+ "basis": "fund",
+ "nav_total": 473363549.0,
+ "fund_units": 35827000.0,
+ "unit_size": null,
+ "holdings": [
+  {
+   "symbol": "2330",
+   "name": "台積電",
+   "market": "TW",
+   "shares": 18000.0,
+   "weight": 8.0805,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet 公司",
+   "market": "US",
+   "shares": 3000.0,
+   "weight": 5.9276,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRWD",
+   "name": "Crowdstrike控股公司",
+   "market": "US",
+   "shares": 3000.0,
+   "weight": 5.3537,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "AMAZON. COM INC",
+   "market": "US",
+   "shares": 2800.0,
+   "weight": 5.1777,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMD",
+   "name": "超微半導體公司",
+   "market": "US",
+   "shares": 1400.0,
+   "weight": 5.0218,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AVGO",
+   "name": "博通公司",
+   "market": "US",
+   "shares": 1800.0,
+   "weight": 4.9233,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corp",
+   "market": "US",
+   "shares": 1500.0,
+   "weight": 4.7438,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MU",
+   "name": "美光科技公司",
+   "market": "US",
+   "shares": 800.0,
+   "weight": 4.5121,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LLY",
+   "name": "禮來公司",
+   "market": "US",
+   "shares": 450.0,
+   "weight": 4.1389,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LITE",
+   "name": "魯門特姆控股公司",
+   "market": "US",
+   "shares": 780.0,
+   "weight": 3.7709,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare公司",
+   "market": "US",
+   "shares": 1200.0,
+   "weight": 3.1461,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PLTR",
+   "name": "帕蘭提爾科技公司",
+   "market": "US",
+   "shares": 2200.0,
+   "weight": 3.1431,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BE",
+   "name": "布魯姆能源公司",
+   "market": "US",
+   "shares": 2000.0,
+   "weight": 2.9778,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ETN",
+   "name": "伊頓公開有限公司",
+   "market": "US",
+   "shares": 1000.0,
+   "weight": 2.3455,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SNOW",
+   "name": "Snowflake公司",
+   "market": "US",
+   "shares": 1100.0,
+   "weight": 2.2688,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista網路公司",
+   "market": "US",
+   "shares": 1350.0,
+   "weight": 2.1359,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "META",
+   "name": "Meta平台公司",
+   "market": "US",
+   "shares": 413.0,
+   "weight": 2.0581,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ASML",
+   "name": "艾司摩爾控股公司",
+   "market": "NA",
+   "shares": 200.0,
+   "weight": 1.9866,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AAPL",
+   "name": "蘋果公司",
+   "market": "US",
+   "shares": 800.0,
+   "weight": 1.8899,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "JPM",
+   "name": "摩根大通銀行",
+   "market": "US",
+   "shares": 800.0,
+   "weight": 1.7023,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MA",
+   "name": "萬事達卡",
+   "market": "US",
+   "shares": 350.0,
+   "weight": 1.603,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SU",
+   "name": "施奈德電機公司",
+   "market": "FP",
+   "shares": 900.0,
+   "weight": 1.5601,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2454",
+   "name": "聯發科",
+   "market": "TW",
+   "shares": 2000.0,
+   "weight": 1.5337,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik Inc",
+   "market": "US",
+   "shares": 1400.0,
+   "weight": 1.2852,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GEV",
+   "name": "奇異維諾瓦公司",
+   "market": "US",
+   "shares": 200.0,
+   "weight": 1.1438,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SKHY",
+   "name": "愛思開海力士公司",
+   "market": "US",
+   "shares": 1200.0,
+   "weight": 1.1101,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ANT",
+   "name": "Anthropic PBC",
+   "market": "US",
+   "shares": 1000.0,
+   "weight": 1.0846,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TSLA",
+   "name": "特斯拉公司",
+   "market": "US",
+   "shares": 350.0,
+   "weight": 0.9629,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SPCX",
+   "name": "太空探索科技公司",
+   "market": "US",
+   "shares": 825.0,
+   "weight": 0.8886,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "P",
+   "name": "愛惠浦公司",
+   "market": "US",
+   "shares": 700.0,
+   "weight": 0.6544,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "JAZZ",
+   "name": "爵士製藥公眾有限公司",
+   "market": "US",
+   "shares": 300.0,
+   "weight": 0.5023,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRDO",
+   "name": "Credo Technology Group Holding",
+   "market": "US",
+   "shares": 600.0,
+   "weight": 0.4298,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NTSK",
+   "name": "Netskope Inc",
+   "market": "US",
+   "shares": 1500.0,
+   "weight": 0.4122,
+   "market_value": null,
+   "kind": "stock"
+  }
+ ],
+ "source": "tsit.com.tw / 申購買回清單",
+ "fetched_at": "2026-12-22T03:48:59+08:00"
+}
