@@ -1008,21 +1008,21 @@
    "kind": "stock"
   },
   {
-   "symbol": "4768",
-   "name": "OTSUKA CORP",
-   "market": "TW",
-   "shares": 500.0,
-   "weight": 0.1255,
-   "market_value": 422374.0,
-   "kind": "stock"
-  },
-  {
    "symbol": "1925",
    "name": "DAIWA HOUSE INDUSTRY CO LTD",
    "market": "TW",
    "shares": 900.0,
    "weight": 0.1255,
    "market_value": 422445.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4768",
+   "name": "OTSUKA CORP",
+   "market": "TW",
+   "shares": 500.0,
+   "weight": 0.1255,
+   "market_value": 422374.0,
    "kind": "stock"
   },
   {
@@ -1135,5 +1135,5 @@
   }
  ],
  "source": "am.jpmorgan.com / 申購買回清單",
- "fetched_at": "2026-12-22T03:48:47+08:00"
+ "fetched_at": "2026-12-22T06:02:47+08:00"
 }
