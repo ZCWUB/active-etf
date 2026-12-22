@@ -657,21 +657,21 @@
    "kind": "stock"
   },
   {
-   "symbol": "8604",
-   "name": "NOMURA HOLDINGS INC",
-   "market": "TW",
-   "shares": 4300.0,
-   "weight": 0.38,
-   "market_value": 1241817.0,
-   "kind": "stock"
-  },
-  {
    "symbol": "5108",
    "name": "BRIDGESTONE CORP",
    "market": "TW",
    "shares": 1400.0,
    "weight": 0.38,
    "market_value": 1242124.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8604",
+   "name": "NOMURA HOLDINGS INC",
+   "market": "TW",
+   "shares": 4300.0,
+   "weight": 0.38,
+   "market_value": 1241817.0,
    "kind": "stock"
   },
   {
@@ -1135,5 +1135,5 @@
   }
  ],
  "source": "am.jpmorgan.com / 申購買回清單",
- "fetched_at": "2026-12-23T01:32:36+08:00"
+ "fetched_at": "2026-12-23T04:23:45+08:00"
 }
