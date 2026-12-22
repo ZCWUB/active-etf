@@ -1,0 +1,311 @@
+{
+ "code": "00990A",
+ "issuer": "元大",
+ "fund_name": "元大全球AI新經濟主動式ETF基金",
+ "as_of": "2026-12-21",
+ "basis": "fund",
+ "nav_total": 27035751136.0,
+ "fund_units": 1980522000.0,
+ "unit_size": 500000.0,
+ "holdings": [
+  {
+   "symbol": "ANT",
+   "name": "ANTHROPIC PBC-CL A",
+   "market": "US",
+   "shares": 387800.0,
+   "weight": 7.04,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "META",
+   "name": "META PLATFORMS INC-CLASS A",
+   "market": "US",
+   "shares": 75040.0,
+   "weight": 6.63,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PLTR",
+   "name": "PALANTIR TECHNOLOGIES INC-A",
+   "market": "US",
+   "shares": 230642.0,
+   "weight": 5.84,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NET",
+   "name": "CLOUDFLARE INC - CLASS A",
+   "market": "US",
+   "shares": 119820.0,
+   "weight": 5.83,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PANW",
+   "name": "PALO ALTO NETWORKS INC",
+   "market": "US",
+   "shares": 94440.0,
+   "weight": 5.69,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "ALPHABET INC-CL A",
+   "market": "US",
+   "shares": 159480.0,
+   "weight": 5.66,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "APP",
+   "name": "APPLOVIN CORP-CLASS A",
+   "market": "US",
+   "shares": 77840.0,
+   "weight": 4.72,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CROWDSTRIKE HOLDINGS INC - A",
+   "market": "US",
+   "shares": 147063.0,
+   "weight": 4.6,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BE",
+   "name": "BLOOM ENERGY CORP- A",
+   "market": "US",
+   "shares": 177407.0,
+   "weight": 4.57,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ANET",
+   "name": "ARISTA NETWORKS INC",
+   "market": "US",
+   "shares": 154100.0,
+   "weight": 4.35,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AVGO",
+   "name": "BROADCOM INC",
+   "market": "US",
+   "shares": 84680.0,
+   "weight": 4.14,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "AMAZON.COM INC",
+   "market": "US",
+   "shares": 118980.0,
+   "weight": 3.92,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2330",
+   "name": "台積電",
+   "market": "TW",
+   "shares": 451000.0,
+   "weight": 3.66,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SHOP",
+   "name": "SHOPIFY INC - CLASS A",
+   "market": "US",
+   "shares": 123600.0,
+   "weight": 2.62,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "FROG",
+   "name": "JFROG LTD",
+   "market": "US",
+   "shares": 170308.0,
+   "weight": 2.52,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NTSK",
+   "name": "NETSKOPE INC-CL A",
+   "market": "US",
+   "shares": 521700.0,
+   "weight": 2.47,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "OKTA",
+   "name": "OKTA INC",
+   "market": "US",
+   "shares": 88844.0,
+   "weight": 2.44,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMD",
+   "name": "ADVANCED MICRO DEVICES",
+   "market": "US",
+   "shares": 38059.0,
+   "weight": 2.35,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "MICROSOFT CORP",
+   "market": "US",
+   "shares": 36160.0,
+   "weight": 2.03,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CSCO",
+   "name": "CISCO SYSTEMS INC",
+   "market": "US",
+   "shares": 117996.0,
+   "weight": 1.9,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "FFIV",
+   "name": "F5 INC",
+   "market": "US",
+   "shares": 31640.0,
+   "weight": 1.75,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8996",
+   "name": "高力",
+   "market": "TW",
+   "shares": 306000.0,
+   "weight": 1.58,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "RBLX",
+   "name": "ROBLOX CORP -CLASS A",
+   "market": "US",
+   "shares": 163900.0,
+   "weight": 1.56,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SNOW",
+   "name": "SNOWFLAKE INC",
+   "market": "US",
+   "shares": 42600.0,
+   "weight": 1.55,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CLS",
+   "name": "CELESTICA INC",
+   "market": "US",
+   "shares": 49560.0,
+   "weight": 1.47,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2454",
+   "name": "聯發科",
+   "market": "TW",
+   "shares": 81000.0,
+   "weight": 1.15,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3443",
+   "name": "創意",
+   "market": "TW",
+   "shares": 45000.0,
+   "weight": 1.13,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MU",
+   "name": "MICRON TECHNOLOGY INC",
+   "market": "US",
+   "shares": 10405.0,
+   "weight": 1.02,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SMTC",
+   "name": "SEMTECH CORP",
+   "market": "US",
+   "shares": 65800.0,
+   "weight": 0.99,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ZS",
+   "name": "ZSCALER INC",
+   "market": "US",
+   "shares": 28400.0,
+   "weight": 0.99,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6324",
+   "name": "HARMONIC DRIVE SYSTEMS INC",
+   "market": "JP",
+   "shares": 132200.0,
+   "weight": 0.66,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6787",
+   "name": "MEIKO ELECTRONICS CO LTD",
+   "market": "JP",
+   "shares": 69400.0,
+   "weight": 0.54,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LITE",
+   "name": "LUMENTUM HOLDINGS INC",
+   "market": "US",
+   "shares": 1444.0,
+   "weight": 0.12,
+   "market_value": null,
+   "kind": "stock"
+  }
+ ],
+ "source": "yuantaetfs.com / 申購買回清單 API",
+ "fetched_at": "2026-12-23T01:31:21+08:00"
+}
