@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-24T01:20:58+08:00",
+ "ran_at": "2026-12-24T03:58:04+08:00",
  "ok": [
   {
    "code": "00403A",
@@ -7,7 +7,7 @@
    "as_of": "2026-12-23",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00411A",
@@ -15,7 +15,7 @@
    "as_of": "2026-12-22",
    "holdings": 31,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00981A",
@@ -23,7 +23,7 @@
    "as_of": "2026-12-23",
    "holdings": 53,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00987D",
@@ -31,7 +31,7 @@
    "as_of": "2026-12-22",
    "holdings": 3,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00988A",
@@ -39,7 +39,7 @@
    "as_of": "2026-12-22",
    "holdings": 31,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00415A",
@@ -47,7 +47,7 @@
    "as_of": "2026-12-23",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00982A",
@@ -55,7 +55,7 @@
    "as_of": "2026-12-23",
    "holdings": 55,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00992A",
@@ -63,7 +63,7 @@
    "as_of": "2026-12-23",
    "holdings": 42,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00997A",
@@ -71,7 +71,7 @@
    "as_of": "2026-12-22",
    "holdings": 41,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00990A",
@@ -79,7 +79,7 @@
    "as_of": "2026-12-22",
    "holdings": 33,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00409A",
@@ -87,7 +87,7 @@
    "as_of": "2026-12-22",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00418A",
@@ -95,7 +95,7 @@
    "as_of": "2026-12-23",
    "holdings": 36,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00986D",
@@ -103,7 +103,7 @@
    "as_of": "2026-12-22",
    "holdings": 21,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00991A",
@@ -111,7 +111,7 @@
    "as_of": "2026-12-23",
    "holdings": 51,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00998A",
@@ -119,7 +119,7 @@
    "as_of": "2026-12-22",
    "holdings": 45,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00406A",
@@ -127,7 +127,7 @@
    "as_of": "2026-12-23",
    "holdings": 59,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00981D",
@@ -135,7 +135,7 @@
    "as_of": "2026-12-22",
    "holdings": 104,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00983A",
@@ -143,7 +143,7 @@
    "as_of": "2026-12-22",
    "holdings": 36,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00995A",
@@ -151,31 +151,7 @@
    "as_of": "2026-12-23",
    "holdings": 57,
    "basis": "fund",
-   "changed": true
-  },
-  {
-   "code": "00405A",
-   "issuer": "富邦",
-   "as_of": "2026-12-23",
-   "holdings": 35,
-   "basis": "fund",
-   "changed": true
-  },
-  {
-   "code": "00982D",
-   "issuer": "富邦",
-   "as_of": "2026-12-22",
-   "holdings": 64,
-   "basis": "fund",
-   "changed": true
-  },
-  {
-   "code": "00983D",
-   "issuer": "富邦",
-   "as_of": "2026-12-22",
-   "holdings": 80,
-   "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00407A",
@@ -183,7 +159,7 @@
    "as_of": "2026-12-23",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00420A",
@@ -191,7 +167,7 @@
    "as_of": "2026-12-22",
    "holdings": 28,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00980A",
@@ -199,7 +175,7 @@
    "as_of": "2026-12-23",
    "holdings": 48,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00985A",
@@ -207,7 +183,7 @@
    "as_of": "2026-12-23",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00999A",
@@ -215,7 +191,7 @@
    "as_of": "2026-12-23",
    "holdings": 60,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00404A",
@@ -223,7 +199,7 @@
    "as_of": "2026-12-23",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00984D",
@@ -231,7 +207,7 @@
    "as_of": "2026-12-22",
    "holdings": 377,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00401A",
@@ -239,7 +215,7 @@
    "as_of": "2026-12-23",
    "holdings": 55,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00421A",
@@ -247,7 +223,7 @@
    "as_of": "2026-12-22",
    "holdings": 125,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00989A",
@@ -255,7 +231,7 @@
    "as_of": "2026-12-22",
    "holdings": 68,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00410A",
@@ -263,7 +239,7 @@
    "as_of": "2026-12-23",
    "holdings": 17,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00416A",
@@ -271,7 +247,7 @@
    "as_of": "2026-12-23",
    "holdings": 29,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00986A",
@@ -279,7 +255,7 @@
    "as_of": "2026-12-22",
    "holdings": 35,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00987A",
@@ -287,7 +263,7 @@
    "as_of": "2026-12-23",
    "holdings": 18,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00402A",
@@ -295,7 +271,7 @@
    "as_of": "2026-12-22",
    "holdings": 44,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00412A",
@@ -303,7 +279,7 @@
    "as_of": "2026-12-22",
    "holdings": 52,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00984A",
@@ -311,7 +287,7 @@
    "as_of": "2026-12-23",
    "holdings": 88,
    "basis": "fund",
-   "changed": true
+   "changed": false
   },
   {
    "code": "00993A",
@@ -319,7 +295,7 @@
    "as_of": "2026-12-23",
    "holdings": 50,
    "basis": "fund",
-   "changed": true
+   "changed": false
   }
  ],
  "failed": [
@@ -327,6 +303,21 @@
    "code": "00400A",
    "issuer": "國泰",
    "error": "discover: cathay Fund/GetFundList failed after 4 tries: 403 Client Error: Forbidden for url: https://cwapi.cathaysite.com.tw/api/Fund/GetFundList?CurrentPage=1&PerPageCount=300&status=1"
+  },
+  {
+   "code": "00405A",
+   "issuer": "富邦",
+   "error": "RuntimeError: no usable snapshot in the last 7 days: missing as_of"
+  },
+  {
+   "code": "00982D",
+   "issuer": "富邦",
+   "error": "RuntimeError: no usable snapshot in the last 7 days: missing as_of"
+  },
+  {
+   "code": "00983D",
+   "issuer": "富邦",
+   "error": "RuntimeError: no usable snapshot in the last 7 days: missing as_of"
   },
   {
    "code": "00996A",
