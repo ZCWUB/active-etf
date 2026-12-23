@@ -1,0 +1,1139 @@
+{
+ "code": "00421A",
+ "issuer": "摩根",
+ "fund_name": "",
+ "as_of": "2026-12-22",
+ "basis": "fund",
+ "nav_total": null,
+ "fund_units": null,
+ "unit_size": null,
+ "holdings": [
+  {
+   "symbol": "8306",
+   "name": "MITSUBISHI UFJ FINANCIAL GRO",
+   "market": "TW",
+   "shares": 22800.0,
+   "weight": 4.3256,
+   "market_value": 14218254.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7203",
+   "name": "TOYOTA MOTOR CORP",
+   "market": "TW",
+   "shares": 19300.0,
+   "weight": 4.3008,
+   "market_value": 14136521.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6501",
+   "name": "HITACHI LTD",
+   "market": "TW",
+   "shares": 9200.0,
+   "weight": 3.383,
+   "market_value": 11119814.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6758",
+   "name": "SONY GROUP CORP",
+   "market": "TW",
+   "shares": 12500.0,
+   "weight": 3.3195,
+   "market_value": 10911084.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6098",
+   "name": "RECRUIT HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 2800.0,
+   "weight": 2.8464,
+   "market_value": 9356165.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8316",
+   "name": "SUMITOMO MITSUI FINANCIAL GR",
+   "market": "TW",
+   "shares": 15200.0,
+   "weight": 2.8169,
+   "market_value": 9259159.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6857",
+   "name": "ADVANTEST CORP",
+   "market": "TW",
+   "shares": 1500.0,
+   "weight": 2.7022,
+   "market_value": 8882104.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8035",
+   "name": "TOKYO ELECTRON LTD",
+   "market": "TW",
+   "shares": 4600.0,
+   "weight": 2.3726,
+   "market_value": 7798581.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6861",
+   "name": "KEYENCE CORP",
+   "market": "TW",
+   "shares": 2300.0,
+   "weight": 2.2377,
+   "market_value": 7355372.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8766",
+   "name": "TOKIO MARINE HOLDINGS INC",
+   "market": "TW",
+   "shares": 60300.0,
+   "weight": 2.1812,
+   "market_value": 7169643.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9983",
+   "name": "FAST RETAILING CO LTD",
+   "market": "TW",
+   "shares": 420.0,
+   "weight": 2.0235,
+   "market_value": 6651200.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9984",
+   "name": "SOFTBANK GROUP CORP",
+   "market": "TW",
+   "shares": 7000.0,
+   "weight": 1.9336,
+   "market_value": 6355591.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8411",
+   "name": "MIZUHO FINANCIAL GROUP INC",
+   "market": "TW",
+   "shares": 3900.0,
+   "weight": 1.8379,
+   "market_value": 6040999.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8001",
+   "name": "ITOCHU CORP",
+   "market": "TW",
+   "shares": 12400.0,
+   "weight": 1.8259,
+   "market_value": 6001639.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4502",
+   "name": "TAKEDA PHARMACEUTICAL CO LTD",
+   "market": "TW",
+   "shares": 3900.0,
+   "weight": 1.7009,
+   "market_value": 5590882.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8031",
+   "name": "MITSUI & CO LTD",
+   "market": "TW",
+   "shares": 5400.0,
+   "weight": 1.6081,
+   "market_value": 5285905.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8058",
+   "name": "MITSUBISHI CORP",
+   "market": "TW",
+   "shares": 4900.0,
+   "weight": 1.5692,
+   "market_value": 5158088.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6503",
+   "name": "MITSUBISHI ELECTRIC CORP",
+   "market": "TW",
+   "shares": 4700.0,
+   "weight": 1.5544,
+   "market_value": 5109421.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9433",
+   "name": "KDDI CORP",
+   "market": "TW",
+   "shares": 8500.0,
+   "weight": 1.5363,
+   "market_value": 5049746.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7741",
+   "name": "HOYA CORP",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 1.4007,
+   "market_value": 4604180.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "285A",
+   "name": "KIOXIA HOLDINGS CORP",
+   "market": "TW",
+   "shares": 2400.0,
+   "weight": 1.3696,
+   "market_value": 4501783.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4063",
+   "name": "SHIN-ETSU CHEMICAL CO LTD",
+   "market": "TW",
+   "shares": 3800.0,
+   "weight": 1.3129,
+   "market_value": 4315644.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7974",
+   "name": "NINTENDO CO LTD",
+   "market": "TW",
+   "shares": 2000.0,
+   "weight": 1.1452,
+   "market_value": 3764196.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7267",
+   "name": "HONDA MOTOR CO LTD",
+   "market": "TW",
+   "shares": 9400.0,
+   "weight": 1.1335,
+   "market_value": 3725840.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6981",
+   "name": "MURATA MANUFACTURING CO LTD",
+   "market": "TW",
+   "shares": 3100.0,
+   "weight": 1.0587,
+   "market_value": 3479985.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6752",
+   "name": "PANASONIC HOLDINGS CORP",
+   "market": "TW",
+   "shares": 5700.0,
+   "weight": 1.0428,
+   "market_value": 3427782.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7011",
+   "name": "MITSUBISHI HEAVY INDUSTRIES",
+   "market": "TW",
+   "shares": 4700.0,
+   "weight": 1.0154,
+   "market_value": 3337551.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9022",
+   "name": "CENTRAL JAPAN RAILWAY CO",
+   "market": "TW",
+   "shares": 3300.0,
+   "weight": 0.9227,
+   "market_value": 3032738.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6702",
+   "name": "FUJITSU LIMITED",
+   "market": "TW",
+   "shares": 3600.0,
+   "weight": 0.9214,
+   "market_value": 3028741.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7182",
+   "name": "JAPAN POST BANK CO LTD",
+   "market": "TW",
+   "shares": 5100.0,
+   "weight": 0.8914,
+   "market_value": 2930003.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8725",
+   "name": "MS&AD INSURANCE GROUP HOLDIN",
+   "market": "TW",
+   "shares": 2700.0,
+   "weight": 0.8755,
+   "market_value": 2877636.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4452",
+   "name": "KAO CORP",
+   "market": "TW",
+   "shares": 3300.0,
+   "weight": 0.8434,
+   "market_value": 2772287.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8015",
+   "name": "TOYOTA TSUSHO CORP",
+   "market": "TW",
+   "shares": 2100.0,
+   "weight": 0.8194,
+   "market_value": 2693198.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7269",
+   "name": "SUZUKI MOTOR CORP",
+   "market": "TW",
+   "shares": 5700.0,
+   "weight": 0.7899,
+   "market_value": 2596397.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2802",
+   "name": "AJINOMOTO CO INC",
+   "market": "TW",
+   "shares": 2900.0,
+   "weight": 0.7754,
+   "market_value": 2548612.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8830",
+   "name": "SUMITOMO REALTY & DEVELOPMEN",
+   "market": "TW",
+   "shares": 3300.0,
+   "weight": 0.759,
+   "market_value": 2494923.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6367",
+   "name": "DAIKIN INDUSTRIES LTD",
+   "market": "TW",
+   "shares": 500.0,
+   "weight": 0.7397,
+   "market_value": 2431291.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4543",
+   "name": "TERUMO CORP",
+   "market": "TW",
+   "shares": 4400.0,
+   "weight": 0.7242,
+   "market_value": 2380369.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8591",
+   "name": "ORIX CORP",
+   "market": "TW",
+   "shares": 2100.0,
+   "weight": 0.6953,
+   "market_value": 2285516.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6954",
+   "name": "FANUC CORP",
+   "market": "TW",
+   "shares": 1800.0,
+   "weight": 0.6909,
+   "market_value": 2270817.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4901",
+   "name": "FUJIFILM HOLDINGS CORP",
+   "market": "TW",
+   "shares": 2600.0,
+   "weight": 0.6848,
+   "market_value": 2250851.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8795",
+   "name": "T&D HOLDINGS INC",
+   "market": "TW",
+   "shares": 2300.0,
+   "weight": 0.6726,
+   "market_value": 2210855.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2914",
+   "name": "JAPAN TOBACCO INC",
+   "market": "TW",
+   "shares": 1800.0,
+   "weight": 0.6655,
+   "market_value": 2187424.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5802",
+   "name": "SUMITOMO ELECTRIC INDUSTRIES",
+   "market": "TW",
+   "shares": 6900.0,
+   "weight": 0.6634,
+   "market_value": 2180444.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7013",
+   "name": "IHI CORP",
+   "market": "TW",
+   "shares": 3600.0,
+   "weight": 0.6191,
+   "market_value": 2035027.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9104",
+   "name": "MITSUI OSK LINES LTD",
+   "market": "TW",
+   "shares": 1400.0,
+   "weight": 0.6109,
+   "market_value": 2008131.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9766",
+   "name": "KONAMI GROUP CORP",
+   "market": "TW",
+   "shares": 300.0,
+   "weight": 0.6099,
+   "market_value": 2004892.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6723",
+   "name": "RENESAS ELECTRONICS CORP",
+   "market": "TW",
+   "shares": 3900.0,
+   "weight": 0.6093,
+   "market_value": 2002740.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1812",
+   "name": "KAJIMA CORP",
+   "market": "TW",
+   "shares": 1900.0,
+   "weight": 0.6046,
+   "market_value": 1987222.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8308",
+   "name": "RESONA HOLDINGS INC",
+   "market": "TW",
+   "shares": 5000.0,
+   "weight": 0.6043,
+   "market_value": 1986443.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8801",
+   "name": "MITSUI FUDOSAN CO LTD",
+   "market": "TW",
+   "shares": 5900.0,
+   "weight": 0.5978,
+   "market_value": 1964825.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6146",
+   "name": "DISCO CORP",
+   "market": "TW",
+   "shares": 200.0,
+   "weight": 0.5776,
+   "market_value": 1898703.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9020",
+   "name": "EAST JAPAN RAILWAY CO",
+   "market": "TW",
+   "shares": 2200.0,
+   "weight": 0.5568,
+   "market_value": 1830151.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1605",
+   "name": "INPEX CORP",
+   "market": "TW",
+   "shares": 2600.0,
+   "weight": 0.5393,
+   "market_value": 1772751.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6326",
+   "name": "KUBOTA CORP",
+   "market": "TW",
+   "shares": 3300.0,
+   "weight": 0.5117,
+   "market_value": 1682111.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7832",
+   "name": "BANDAI NAMCO HOLDINGS INC",
+   "market": "TW",
+   "shares": 1100.0,
+   "weight": 0.5034,
+   "market_value": 1654713.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6701",
+   "name": "NEC CORP",
+   "market": "TW",
+   "shares": 1400.0,
+   "weight": 0.5007,
+   "market_value": 1645939.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8053",
+   "name": "SUMITOMO CORP",
+   "market": "TW",
+   "shares": 4600.0,
+   "weight": 0.4795,
+   "market_value": 1576219.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9432",
+   "name": "NIPPON TELEGRAPH & TELEPHONE",
+   "market": "TW",
+   "shares": 41800.0,
+   "weight": 0.4682,
+   "market_value": 1538987.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4578",
+   "name": "OTSUKA HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 600.0,
+   "weight": 0.4644,
+   "market_value": 1526424.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4568",
+   "name": "DAIICHI SANKYO CO LTD",
+   "market": "TW",
+   "shares": 2400.0,
+   "weight": 0.4487,
+   "market_value": 1475010.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4004",
+   "name": "RESONAC HOLDINGS CORP",
+   "market": "TW",
+   "shares": 500.0,
+   "weight": 0.448,
+   "market_value": 1472407.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4503",
+   "name": "ASTELLAS PHARMA INC",
+   "market": "TW",
+   "shares": 2600.0,
+   "weight": 0.4368,
+   "market_value": 1435630.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8002",
+   "name": "MARUBENI CORP",
+   "market": "TW",
+   "shares": 1500.0,
+   "weight": 0.4359,
+   "market_value": 1432945.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4684",
+   "name": "OBIC CO LTD",
+   "market": "TW",
+   "shares": 1000.0,
+   "weight": 0.4278,
+   "market_value": 1406090.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4519",
+   "name": "CHUGAI PHARMACEUTICAL CO LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.411,
+   "market_value": 1350904.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9697",
+   "name": "CAPCOM CO LTD",
+   "market": "TW",
+   "shares": 1400.0,
+   "weight": 0.4095,
+   "market_value": 1346025.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8630",
+   "name": "SOMPO HOLDINGS INC",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.4019,
+   "market_value": 1321015.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9531",
+   "name": "TOKYO GAS CO LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.4001,
+   "market_value": 1315111.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8697",
+   "name": "JAPAN EXCHANGE GROUP INC",
+   "market": "TW",
+   "shares": 2800.0,
+   "weight": 0.3936,
+   "market_value": 1293791.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7936",
+   "name": "ASICS CORP",
+   "market": "TW",
+   "shares": 1600.0,
+   "weight": 0.3895,
+   "market_value": 1280179.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5108",
+   "name": "BRIDGESTONE CORP",
+   "market": "TW",
+   "shares": 1400.0,
+   "weight": 0.3844,
+   "market_value": 1263656.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6762",
+   "name": "TDK CORP",
+   "market": "TW",
+   "shares": 2400.0,
+   "weight": 0.3844,
+   "market_value": 1263451.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8604",
+   "name": "NOMURA HOLDINGS INC",
+   "market": "TW",
+   "shares": 4300.0,
+   "weight": 0.3779,
+   "market_value": 1242029.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7453",
+   "name": "RYOHIN KEIKAKU CO LTD",
+   "market": "TW",
+   "shares": 1300.0,
+   "weight": 0.3774,
+   "market_value": 1240553.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5803",
+   "name": "FUJIKURA LTD",
+   "market": "TW",
+   "shares": 2400.0,
+   "weight": 0.3597,
+   "market_value": 1182272.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9532",
+   "name": "OSAKA GAS CO LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.3445,
+   "market_value": 1132457.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6301",
+   "name": "KOMATSU LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.3429,
+   "market_value": 1127106.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4091",
+   "name": "NIPPON SANSO HOLDINGS CORP",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.3426,
+   "market_value": 1126184.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5401",
+   "name": "NIPPON STEEL CORP",
+   "market": "TW",
+   "shares": 7700.0,
+   "weight": 0.3338,
+   "market_value": 1097053.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8331",
+   "name": "CHIBA BANK LTD/THE",
+   "market": "TW",
+   "shares": 2300.0,
+   "weight": 0.3334,
+   "market_value": 1095998.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4307",
+   "name": "NOMURA RESEARCH INSTITUTE LT",
+   "market": "TW",
+   "shares": 700.0,
+   "weight": 0.3224,
+   "market_value": 1059744.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1801",
+   "name": "TAISEI CORP",
+   "market": "TW",
+   "shares": 400.0,
+   "weight": 0.3181,
+   "market_value": 1045496.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6902",
+   "name": "DENSO CORP",
+   "market": "TW",
+   "shares": 2400.0,
+   "weight": 0.3045,
+   "market_value": 1000724.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6361",
+   "name": "EBARA CORP",
+   "market": "TW",
+   "shares": 1300.0,
+   "weight": 0.3005,
+   "market_value": 987645.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8473",
+   "name": "SBI HOLDINGS INC",
+   "market": "TW",
+   "shares": 1800.0,
+   "weight": 0.2998,
+   "market_value": 985411.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3407",
+   "name": "ASAHI KASEI CORP",
+   "market": "TW",
+   "shares": 2800.0,
+   "weight": 0.2809,
+   "market_value": 923276.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8750",
+   "name": "DAI-ICHI LIFE HOLDINGS INC",
+   "market": "TW",
+   "shares": 2500.0,
+   "weight": 0.2729,
+   "market_value": 897128.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4689",
+   "name": "Z HOLDINGS CORP",
+   "market": "TW",
+   "shares": 8000.0,
+   "weight": 0.267,
+   "market_value": 877561.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5020",
+   "name": "ENEOS HOLDINGS INC",
+   "market": "TW",
+   "shares": 3500.0,
+   "weight": 0.2631,
+   "market_value": 864943.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9434",
+   "name": "SOFTBANK CORP",
+   "market": "TW",
+   "shares": 15900.0,
+   "weight": 0.2493,
+   "market_value": 819435.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4062",
+   "name": "IBIDEN CO LTD",
+   "market": "TW",
+   "shares": 700.0,
+   "weight": 0.2461,
+   "market_value": 808763.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6920",
+   "name": "LASERTEC CORP",
+   "market": "TW",
+   "shares": 100.0,
+   "weight": 0.2448,
+   "market_value": 804622.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8136",
+   "name": "SANRIO CO LTD",
+   "market": "TW",
+   "shares": 3900.0,
+   "weight": 0.2382,
+   "market_value": 782867.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7733",
+   "name": "OLYMPUS CORP",
+   "market": "TW",
+   "shares": 1900.0,
+   "weight": 0.2365,
+   "market_value": 777439.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6504",
+   "name": "FUJI ELECTRIC CO LTD",
+   "market": "TW",
+   "shares": 300.0,
+   "weight": 0.2345,
+   "market_value": 770900.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4911",
+   "name": "SHISEIDO CO LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.2306,
+   "market_value": 758108.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4523",
+   "name": "EISAI CO LTD",
+   "market": "TW",
+   "shares": 700.0,
+   "weight": 0.2294,
+   "market_value": 753946.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7550",
+   "name": "ZENSHO HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 300.0,
+   "weight": 0.2218,
+   "market_value": 729080.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6971",
+   "name": "KYOCERA CORP",
+   "market": "TW",
+   "shares": 1200.0,
+   "weight": 0.2216,
+   "market_value": 728526.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4661",
+   "name": "ORIENTAL LAND CO LTD",
+   "market": "TW",
+   "shares": 1000.0,
+   "weight": 0.221,
+   "market_value": 726517.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "3382",
+   "name": "SEVEN & I HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 1500.0,
+   "weight": 0.208,
+   "market_value": 683570.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4507",
+   "name": "SHIONOGI & CO LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.1844,
+   "market_value": 606080.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5016",
+   "name": "JX ADVANCED METALS CORP",
+   "market": "TW",
+   "shares": 1500.0,
+   "weight": 0.1789,
+   "market_value": 587938.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2503",
+   "name": "KIRIN HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.1692,
+   "market_value": 556265.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5801",
+   "name": "FURUKAWA ELECTRIC CO LTD",
+   "market": "TW",
+   "shares": 1300.0,
+   "weight": 0.1689,
+   "market_value": 555251.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1928",
+   "name": "SEKISUI HOUSE LTD",
+   "market": "TW",
+   "shares": 800.0,
+   "weight": 0.1612,
+   "market_value": 529882.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4755",
+   "name": "Rakuten Group Inc",
+   "market": "TW",
+   "shares": 4100.0,
+   "weight": 0.1551,
+   "market_value": 509845.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9502",
+   "name": "CHUBU ELECTRIC POWER CO INC",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.1462,
+   "market_value": 480436.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9843",
+   "name": "NITORI HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 700.0,
+   "weight": 0.1435,
+   "market_value": 471539.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9602",
+   "name": "TOHO CO LTD",
+   "market": "TW",
+   "shares": 1200.0,
+   "weight": 0.1417,
+   "market_value": 465676.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1925",
+   "name": "DAIWA HOUSE INDUSTRY CO LTD",
+   "market": "TW",
+   "shares": 900.0,
+   "weight": 0.1317,
+   "market_value": 432743.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4768",
+   "name": "OTSUKA CORP",
+   "market": "TW",
+   "shares": 500.0,
+   "weight": 0.1296,
+   "market_value": 426091.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "9503",
+   "name": "KANSAI ELECTRIC POWER CO INC",
+   "market": "TW",
+   "shares": 700.0,
+   "weight": 0.1222,
+   "market_value": 401511.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "1802",
+   "name": "OBAYASHI CORP",
+   "market": "TW",
+   "shares": 500.0,
+   "weight": 0.1125,
+   "market_value": 369716.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5713",
+   "name": "SUMITOMO METAL MINING CO LTD",
+   "market": "TW",
+   "shares": 300.0,
+   "weight": 0.1124,
+   "market_value": 369491.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7202",
+   "name": "ISUZU MOTORS LTD",
+   "market": "TW",
+   "shares": 800.0,
+   "weight": 0.1091,
+   "market_value": 358667.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "4612",
+   "name": "NIPPON PAINT HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 1100.0,
+   "weight": 0.1052,
+   "market_value": 345690.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2502",
+   "name": "ASAHI GROUP HOLDINGS LTD",
+   "market": "TW",
+   "shares": 700.0,
+   "weight": 0.0782,
+   "market_value": 257008.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "6479",
+   "name": "MINEBEA MITSUMI INC",
+   "market": "TW",
+   "shares": 300.0,
+   "weight": 0.066,
+   "market_value": 216971.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8601",
+   "name": "DAIWA SECURITIES GROUP INC",
+   "market": "TW",
+   "shares": 500.0,
+   "weight": 0.0529,
+   "market_value": 173942.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "7735",
+   "name": "SCREEN HOLDINGS CO LTD",
+   "market": "TW",
+   "shares": 100.0,
+   "weight": 0.0459,
+   "market_value": 150941.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "2801",
+   "name": "KIKKOMAN CORP",
+   "market": "TW",
+   "shares": 400.0,
+   "weight": 0.0446,
+   "market_value": 146615.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "5706",
+   "name": "MITSUI MINING & SMELTING CO",
+   "market": "TW",
+   "shares": 400.0,
+   "weight": 0.0308,
+   "market_value": 101188.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TMIH7",
+   "name": "MINI TPX IDX FUT 11MAR27 TMIH7",
+   "market": "TW",
+   "shares": 20.0,
+   "weight": 0.0575,
+   "market_value": 189112.0,
+   "kind": "future"
+  }
+ ],
+ "source": "am.jpmorgan.com / 申購買回清單",
+ "fetched_at": "2026-12-24T01:19:32+08:00"
+}
