@@ -1,0 +1,401 @@
+{
+ "code": "00998A",
+ "issuer": "復華",
+ "fund_name": "復華全球金融股票入息主動式ETF基金",
+ "as_of": "2026-12-28",
+ "basis": "fund",
+ "nav_total": 6482188067.0,
+ "fund_units": 421609000.0,
+ "unit_size": null,
+ "holdings": [
+  {
+   "symbol": "UCG",
+   "name": "裕信銀行",
+   "market": "IM",
+   "shares": 170000.0,
+   "weight": 7.586,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NLY",
+   "name": "安納利資本管理公司",
+   "market": "US",
+   "shares": 680000.0,
+   "weight": 6.255,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TPEIR",
+   "name": "Piraeus Bank SA",
+   "market": "GA",
+   "shares": 950000.0,
+   "weight": 4.732,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BAMI",
+   "name": "BPM銀行股份公司",
+   "market": "IM",
+   "shares": 600000.0,
+   "weight": 4.722,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AGS",
+   "name": "Ageas",
+   "market": "BB",
+   "shares": 90000.0,
+   "weight": 3.777,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AV/",
+   "name": "英傑華保險",
+   "market": "LN",
+   "shares": 730000.0,
+   "weight": 3.651,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "EUROB",
+   "name": "Eurobank SA",
+   "market": "GA",
+   "shares": 1400000.0,
+   "weight": 3.567,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BOCHGR",
+   "name": "賽普勒斯銀行控股公開有限公司",
+   "market": "GA",
+   "shares": 610000.0,
+   "weight": 3.452,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LADR",
+   "name": "階梯資本公司",
+   "market": "US",
+   "shares": 700000.0,
+   "weight": 3.355,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ADM",
+   "name": "Admiral集團公開有限公司",
+   "market": "LN",
+   "shares": 120000.0,
+   "weight": 3.266,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "RITM",
+   "name": "Rithm資本公司",
+   "market": "US",
+   "shares": 690000.0,
+   "weight": 3.04,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "HSX",
+   "name": "Hiscox有限公司",
+   "market": "LN",
+   "shares": 200000.0,
+   "weight": 2.699,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ENX",
+   "name": "泛歐交易所",
+   "market": "FP",
+   "shares": 25000.0,
+   "weight": 2.459,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BXMT",
+   "name": "百仕通抵押信託公司",
+   "market": "US",
+   "shares": 440000.0,
+   "weight": 2.421,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "JPM",
+   "name": "摩根大通銀行",
+   "market": "US",
+   "shares": 15000.0,
+   "weight": 2.382,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BLK",
+   "name": "貝萊德公司",
+   "market": "US",
+   "shares": 4000.0,
+   "weight": 2.328,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "V",
+   "name": "威士卡",
+   "market": "US",
+   "shares": 10000.0,
+   "weight": 2.28,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "STWD",
+   "name": "史塔屋資產信託",
+   "market": "US",
+   "shares": 350000.0,
+   "weight": 2.024,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AGN",
+   "name": "荷蘭保險公司",
+   "market": "NA",
+   "shares": 450000.0,
+   "weight": 2.007,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MS/PK",
+   "name": "摩根士丹利",
+   "market": "PERP",
+   "shares": 190000.0,
+   "weight": 1.994,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8725",
+   "name": "MS&AD保險集團控股公司",
+   "market": "JP",
+   "shares": 100000.0,
+   "weight": 1.652,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ICE",
+   "name": "洲際交易所",
+   "market": "US",
+   "shares": 17500.0,
+   "weight": 1.625,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ORC",
+   "name": "蘭嶼資本公司",
+   "market": "US",
+   "shares": 600000.0,
+   "weight": 1.6,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "EQH",
+   "name": "公平控股公司",
+   "market": "US",
+   "shares": 60000.0,
+   "weight": 1.577,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8766",
+   "name": "東京海上控股",
+   "market": "JP",
+   "shares": 840000.0,
+   "weight": 1.543,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TRV",
+   "name": "旅行者保險公司",
+   "market": "US",
+   "shares": 7600.0,
+   "weight": 1.499,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ALV",
+   "name": "安聯集團",
+   "market": "GY",
+   "shares": 5400.0,
+   "weight": 1.429,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "VCTR",
+   "name": "Victory Capital Holdings Inc",
+   "market": "US",
+   "shares": 25000.0,
+   "weight": 1.367,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMUN",
+   "name": "東方匯理資產管理有限責任公司",
+   "market": "FP",
+   "shares": 25000.0,
+   "weight": 1.366,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ASRNL",
+   "name": "ASR荷蘭公眾有限公司",
+   "market": "NA",
+   "shares": 30000.0,
+   "weight": 1.352,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LRE",
+   "name": "Lancashire Holdings Ltd",
+   "market": "LN",
+   "shares": 300000.0,
+   "weight": 1.323,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8630",
+   "name": "損保控股公司",
+   "market": "JP",
+   "shares": 52000.0,
+   "weight": 1.175,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NDAQ",
+   "name": "那斯達克有限公司",
+   "market": "US",
+   "shares": 20000.0,
+   "weight": 1.168,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "UNI",
+   "name": "Unipol保險股份公司",
+   "market": "IM",
+   "shares": 70160.0,
+   "weight": 1.125,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ISP",
+   "name": "聯合聖保羅銀行",
+   "market": "IM",
+   "shares": 350000.0,
+   "weight": 1.107,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "BNY",
+   "name": "紐約梅隆銀行",
+   "market": "US",
+   "shares": 14000.0,
+   "weight": 1.014,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CS",
+   "name": "安盛有限責任公司",
+   "market": "FP",
+   "shares": 38000.0,
+   "weight": 1.012,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "G",
+   "name": "忠意保險股份公司",
+   "market": "IM",
+   "shares": 40000.0,
+   "weight": 1.004,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GLE",
+   "name": "法國興業銀行股份有限公司",
+   "market": "FP",
+   "shares": 26000.0,
+   "weight": 0.998,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CBOE",
+   "name": "芝加哥選擇權交易所全球市場公",
+   "market": "US",
+   "shares": 5200.0,
+   "weight": 0.996,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8750",
+   "name": "第一生命集團公司",
+   "market": "JP",
+   "shares": 130000.0,
+   "weight": 0.731,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "8309",
+   "name": "三井住友信託集團公司",
+   "market": "JP",
+   "shares": 140000.0,
+   "weight": 0.718,
+   "market_value": null,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CHYM",
+   "name": "Chime Financial Inc",
+   "market": "US",
+   "shares": 20000.0,
+   "weight": 0.343,
+   "market_value": null,
+   "kind": "stock"
+  }
+ ],
+ "source": "fhtrust.com.tw / 基金資產明細",
+ "fetched_at": "2026-12-30T01:55:34+08:00"
+}
