@@ -1,0 +1,626 @@
+{
+ "code": "00989A",
+ "issuer": "摩根",
+ "fund_name": "",
+ "as_of": "2026-12-29",
+ "basis": "fund",
+ "nav_total": null,
+ "fund_units": null,
+ "unit_size": null,
+ "holdings": [
+  {
+   "symbol": "ANT",
+   "name": "ANTHROPIC PBC-CL A",
+   "market": "TW",
+   "shares": 9179.0,
+   "weight": 4.8085,
+   "market_value": 45608037.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PANW",
+   "name": "PALO ALTO NETWORKS INC",
+   "market": "TW",
+   "shares": 2478.0,
+   "weight": 4.3839,
+   "market_value": 41580383.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AVGO",
+   "name": "BROADCOM INC",
+   "market": "TW",
+   "shares": 2844.0,
+   "weight": 3.944,
+   "market_value": 37407812.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "META",
+   "name": "META PLATFORMS INC-CLASS A",
+   "market": "TW",
+   "shares": 1504.0,
+   "weight": 3.7842,
+   "market_value": 35892078.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CROWDSTRIKE HOLDINGS INC - A",
+   "market": "TW",
+   "shares": 3776.0,
+   "weight": 3.4621,
+   "market_value": 32837782.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TTWO",
+   "name": "TAKE-TWO INTERACTIVE SOFTWRE",
+   "market": "TW",
+   "shares": 4491.0,
+   "weight": 3.2678,
+   "market_value": 30994641.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NET",
+   "name": "CLOUDFLARE INC - CLASS A",
+   "market": "TW",
+   "shares": 2216.0,
+   "weight": 3.0697,
+   "market_value": 29115353.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TSLA",
+   "name": "TESLA INC",
+   "market": "TW",
+   "shares": 2240.0,
+   "weight": 2.9991,
+   "market_value": 28446056.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SNOW",
+   "name": "SNOWFLAKE INC-CLASS A",
+   "market": "TW",
+   "shares": 2818.0,
+   "weight": 2.9814,
+   "market_value": 28277618.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SHOP",
+   "name": "SHOPIFY INC - CLASS A",
+   "market": "TW",
+   "shares": 4757.0,
+   "weight": 2.9386,
+   "market_value": 27871758.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GOOG",
+   "name": "ALPHABET INC-CL C",
+   "market": "TW",
+   "shares": 2770.0,
+   "weight": 2.7195,
+   "market_value": 25793790.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMD",
+   "name": "ADVANCED MICRO DEVICES",
+   "market": "TW",
+   "shares": 1547.0,
+   "weight": 2.571,
+   "market_value": 24385667.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ASML",
+   "name": "ASML HOLDING NV-NY REG SHS",
+   "market": "TW",
+   "shares": 508.0,
+   "weight": 2.4344,
+   "market_value": 23090126.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA CORP",
+   "market": "TW",
+   "shares": 4844.0,
+   "weight": 2.3649,
+   "market_value": 22430798.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TSM",
+   "name": "TAIWAN SEMICONDUCTOR-SP ADR",
+   "market": "TW",
+   "shares": 1964.0,
+   "weight": 2.3446,
+   "market_value": 22237585.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "MICROSOFT CORP",
+   "market": "TW",
+   "shares": 1309.0,
+   "weight": 2.1066,
+   "market_value": 19980330.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "IBM",
+   "name": "INTL BUSINESS MACHINES CORP",
+   "market": "TW",
+   "shares": 2106.0,
+   "weight": 2.0879,
+   "market_value": 19802835.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TXN",
+   "name": "TEXAS INSTRUMENTS INC",
+   "market": "TW",
+   "shares": 2037.0,
+   "weight": 2.0727,
+   "market_value": 19658945.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "AMAZON.COM INC",
+   "market": "TW",
+   "shares": 2081.0,
+   "weight": 1.9868,
+   "market_value": 18844224.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "PLTR",
+   "name": "PALANTIR TECHNOLOGIES INC-A",
+   "market": "TW",
+   "shares": 2584.0,
+   "weight": 1.8776,
+   "market_value": 17808712.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRM",
+   "name": "SALESFORCE INC",
+   "market": "TW",
+   "shares": 3417.0,
+   "weight": 1.8609,
+   "market_value": 17650119.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ADI",
+   "name": "ANALOG DEVICES INC",
+   "market": "TW",
+   "shares": 1341.0,
+   "weight": 1.6758,
+   "market_value": 15894943.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MPWR",
+   "name": "MONOLITHIC POWER SYSTEMS INC",
+   "market": "TW",
+   "shares": 329.0,
+   "weight": 1.6348,
+   "market_value": 15506192.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "U",
+   "name": "UNITY SOFTWARE INC",
+   "market": "TW",
+   "shares": 8668.0,
+   "weight": 1.6177,
+   "market_value": 15343730.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ACN",
+   "name": "ACCENTURE PLC-CL A",
+   "market": "TW",
+   "shares": 1861.0,
+   "weight": 1.4961,
+   "market_value": 14190061.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TWLO",
+   "name": "TWILIO INC - A",
+   "market": "TW",
+   "shares": 2137.0,
+   "weight": 1.3066,
+   "market_value": 12393069.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LRCX",
+   "name": "LAM RESEARCH CORP",
+   "market": "TW",
+   "shares": 2065.0,
+   "weight": 1.304,
+   "market_value": 12367948.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SPCX",
+   "name": "SPACE EXPLORATION TECHN-CL A",
+   "market": "TW",
+   "shares": 2330.0,
+   "weight": 1.2544,
+   "market_value": 11897504.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "RIVN",
+   "name": "RIVIAN AUTOMOTIVE INC-A",
+   "market": "TW",
+   "shares": 27110.0,
+   "weight": 1.2092,
+   "market_value": 11468614.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "DDOG",
+   "name": "DATADOG INC - CLASS A",
+   "market": "TW",
+   "shares": 1726.0,
+   "weight": 1.173,
+   "market_value": 11125920.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "INTC",
+   "name": "INTEL CORP",
+   "market": "TW",
+   "shares": 5833.0,
+   "weight": 1.1687,
+   "market_value": 11084887.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "VEEV",
+   "name": "VEEVA SYSTEMS INC-CLASS A",
+   "market": "TW",
+   "shares": 1206.0,
+   "weight": 1.1649,
+   "market_value": 11048721.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ILMN",
+   "name": "ILLUMINA INC",
+   "market": "TW",
+   "shares": 1404.0,
+   "weight": 1.1474,
+   "market_value": 10883172.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TEM",
+   "name": "TEMPUS AI INC",
+   "market": "TW",
+   "shares": 5049.0,
+   "weight": 1.1408,
+   "market_value": 10819815.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "HOOD",
+   "name": "ROBINHOOD MARKETS INC - A",
+   "market": "TW",
+   "shares": 4310.0,
+   "weight": 1.0824,
+   "market_value": 10266047.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "OKTA",
+   "name": "OKTA INC",
+   "market": "TW",
+   "shares": 1228.0,
+   "weight": 1.0377,
+   "market_value": 9841960.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SWKS",
+   "name": "SKYWORKS SOLUTIONS INC",
+   "market": "TW",
+   "shares": 3786.0,
+   "weight": 1.036,
+   "market_value": 9826247.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "HUBS",
+   "name": "HUBSPOT INC",
+   "market": "TW",
+   "shares": 1776.0,
+   "weight": 0.986,
+   "market_value": 9351574.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ZM",
+   "name": "ZOOM COMMUNICATIONS INC",
+   "market": "TW",
+   "shares": 2994.0,
+   "weight": 0.9193,
+   "market_value": 8719624.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TEAM",
+   "name": "ATLASSIAN CORP PLC-CLASS A",
+   "market": "TW",
+   "shares": 2033.0,
+   "weight": 0.915,
+   "market_value": 8678344.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SNPS",
+   "name": "SYNOPSYS INC",
+   "market": "TW",
+   "shares": 599.0,
+   "weight": 0.8759,
+   "market_value": 8307988.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TXG",
+   "name": "10X GENOMICS INC-CLASS A",
+   "market": "TW",
+   "shares": 3262.0,
+   "weight": 0.8262,
+   "market_value": 7836643.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ROK",
+   "name": "ROCKWELL AUTOMATION INC",
+   "market": "TW",
+   "shares": 585.0,
+   "weight": 0.8239,
+   "market_value": 7814130.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ESTC",
+   "name": "ELASTIC NV",
+   "market": "TW",
+   "shares": 2633.0,
+   "weight": 0.7255,
+   "market_value": 6881593.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TWST",
+   "name": "TWIST BIOSCIENCE CORP",
+   "market": "TW",
+   "shares": 1647.0,
+   "weight": 0.7062,
+   "market_value": 6698024.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LITE",
+   "name": "LUMENTUM HOLDINGS INC",
+   "market": "TW",
+   "shares": 322.0,
+   "weight": 0.7034,
+   "market_value": 6671852.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CDNS",
+   "name": "CADENCE DESIGN SYS INC",
+   "market": "TW",
+   "shares": 720.0,
+   "weight": 0.7,
+   "market_value": 6639560.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GWRE",
+   "name": "GUIDEWIRE SOFTWARE INC",
+   "market": "TW",
+   "shares": 1513.0,
+   "weight": 0.6836,
+   "market_value": 6483603.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent Corp",
+   "market": "TW",
+   "shares": 759.0,
+   "weight": 0.6564,
+   "market_value": 6226085.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MDB",
+   "name": "MONGODB INC",
+   "market": "TW",
+   "shares": 657.0,
+   "weight": 0.6402,
+   "market_value": 6072495.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LMND",
+   "name": "LEMONADE INC",
+   "market": "TW",
+   "shares": 4146.0,
+   "weight": 0.611,
+   "market_value": 5794800.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CIEN",
+   "name": "CIENA CORP",
+   "market": "TW",
+   "shares": 620.0,
+   "weight": 0.5725,
+   "market_value": 5429910.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "WRBY",
+   "name": "WARBY PARKER INC-CLASS A",
+   "market": "TW",
+   "shares": 8004.0,
+   "weight": 0.5204,
+   "market_value": 4936171.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "LSCC",
+   "name": "LATTICE SEMICONDUCTOR CORP",
+   "market": "TW",
+   "shares": 809.0,
+   "weight": 0.5093,
+   "market_value": 4830655.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MTSI",
+   "name": "MACOM TECHNOLOGY SOLUTIONS H",
+   "market": "TW",
+   "shares": 624.0,
+   "weight": 0.5013,
+   "market_value": 4754266.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRWV",
+   "name": "COREWEAVE INC",
+   "market": "TW",
+   "shares": 2444.0,
+   "weight": 0.4808,
+   "market_value": 4560511.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "JBL",
+   "name": "JABIL INC",
+   "market": "TW",
+   "shares": 465.0,
+   "weight": 0.4796,
+   "market_value": 4549309.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CRDO",
+   "name": "CREDO TECHNOLOGY GROUP HOLDI",
+   "market": "TW",
+   "shares": 1432.0,
+   "weight": 0.4467,
+   "market_value": 4237240.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "MRVL",
+   "name": "MARVELL TECHNOLOGY INC",
+   "market": "TW",
+   "shares": 793.0,
+   "weight": 0.4411,
+   "market_value": 4183425.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ANET",
+   "name": "ARISTA NETWORKS INC",
+   "market": "TW",
+   "shares": 510.0,
+   "weight": 0.4136,
+   "market_value": 3922612.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "SYM",
+   "name": "SYMBOTIC INC",
+   "market": "TW",
+   "shares": 3600.0,
+   "weight": 0.4103,
+   "market_value": 3891836.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "CBRS",
+   "name": "CEREBRAS SYSTEMS INC - A",
+   "market": "TW",
+   "shares": 961.0,
+   "weight": 0.3984,
+   "market_value": 3778295.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "NU",
+   "name": "NU HOLDINGS LTD/CAYMAN ISL-A",
+   "market": "TW",
+   "shares": 7564.0,
+   "weight": 0.3432,
+   "market_value": 3254872.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "ENTG",
+   "name": "ENTEGRIS INC",
+   "market": "TW",
+   "shares": 658.0,
+   "weight": 0.3294,
+   "market_value": 3124160.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GTLB",
+   "name": "GITLAB INC-CL A",
+   "market": "TW",
+   "shares": 1672.0,
+   "weight": 0.3098,
+   "market_value": 2938706.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TTMI",
+   "name": "TTM TECHNOLOGIES",
+   "market": "TW",
+   "shares": 1135.0,
+   "weight": 0.2656,
+   "market_value": 2519289.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "TER",
+   "name": "TERADYNE INC",
+   "market": "TW",
+   "shares": 337.0,
+   "weight": 0.2587,
+   "market_value": 2453780.0,
+   "kind": "stock"
+  },
+  {
+   "symbol": "GENB",
+   "name": "GENERATE BIOMEDICINES INC",
+   "market": "TW",
+   "shares": 2245.0,
+   "weight": 0.0958,
+   "market_value": 908545.0,
+   "kind": "stock"
+  }
+ ],
+ "source": "am.jpmorgan.com / 申購買回清單",
+ "fetched_at": "2026-12-31T01:39:10+08:00"
+}
