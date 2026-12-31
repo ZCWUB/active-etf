@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-31",
+ "fetched_at": "2027-01-01T01:50:42+08:00",
+ "source": "TWSE MIS all_etf",
+ "quotes": {
+  "00416A": {
+   "price": 7.26,
+   "nav": 7.3,
+   "premium_pct": -0.55,
+   "units": 811097000.0,
+   "units_change": -1500000.0,
+   "quoted_at": "16:59:45",
+   "aum": 5921008100.0
+  },
+  "00986A": {
+   "price": 13.25,
+   "nav": 13.26,
+   "premium_pct": -0.11,
+   "units": 34827000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:45",
+   "aum": 461806020.0
+  },
+  "00987A": {
+   "price": 10.85,
+   "nav": 10.91,
+   "premium_pct": -0.55,
+   "units": 156143000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:45",
+   "aum": 1703520130.0
+  },
+  "00408A": {
+   "price": 6.99,
+   "nav": 7.01,
+   "premium_pct": -0.29,
+   "units": 161634000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:57",
+   "aum": 1133054340.0
+  },
+  "00994A": {
+   "price": 11.29,
+   "nav": 11.35,
+   "premium_pct": -0.53,
+   "units": 219190000.0,
+   "units_change": -1500000.0,
+   "quoted_at": "17:00:57",
+   "aum": 2487806500.0
+  },
+  "00406A": {
+   "price": 6.27,
+   "nav": 6.21,
+   "premium_pct": 0.97,
+   "units": 32441562000.0,
+   "units_change": 125500000.0,
+   "quoted_at": "13:34:45",
+   "aum": 201462100020.0
+  },
+  "00981D": {
+   "price": 10.1,
+   "nav": 10.1082,
+   "premium_pct": -0.08,
+   "units": 458800000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:01",
+   "aum": 4637642160.0
+  },
+  "00983A": {
+   "price": 11.58,
+   "nav": 11.54,
+   "premium_pct": 0.35,
+   "units": 67186000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:01",
+   "aum": 775326440.0
+  },
+  "00995A": {
+   "price": 11.52,
+   "nav": 11.56,
+   "premium_pct": -0.35,
+   "units": 291035000.0,
+   "units_change": -1500000.0,
+   "quoted_at": "13:34:45",
+   "aum": 3364364600.0
+  },
+  "00981A": {
+   "price": 20.25,
+   "nav": 20.35,
+   "premium_pct": -0.49,
+   "units": 12066209000.0,
+   "units_change": -16000000.0,
+   "quoted_at": "16:59:58",
+   "aum": 245547353150.00003
+  },
+  "00988A": {
+   "price": 13.89,
+   "nav": 13.85,
+   "premium_pct": 0.29,
+   "units": 2733437000.0,
+   "units_change": -4000000.0,
+   "quoted_at": "16:59:53",
+   "aum": 37858102450.0
+  },
+  "00403A": {
+   "price": 7.58,
+   "nav": 7.6,
+   "premium_pct": -0.26,
+   "units": 14330519000.0,
+   "units_change": -56500000.0,
+   "quoted_at": "16:59:53",
+   "aum": 108911944400.0
+  },
+  "00411A": {
+   "price": 10.01,
+   "nav": 9.96,
+   "premium_pct": 0.5,
+   "units": 479076000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:52",
+   "aum": 4771596960.0
+  },
+  "00987D": {
+   "price": 9.73,
+   "nav": 9.69,
+   "premium_pct": 0.31,
+   "units": 56023000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:57",
+   "aum": 542862870.0
+  },
+  "00980A": {
+   "price": 16.81,
+   "nav": 16.84,
+   "premium_pct": -0.18,
+   "units": 862230000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:09:36",
+   "aum": 14519953200.0
+  },
+  "00985A": {
+   "price": 16.89,
+   "nav": 16.93,
+   "premium_pct": -0.24,
+   "units": 1457789000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:09:36",
+   "aum": 24680367770.0
+  },
+  "00999A": {
+   "price": 8.1,
+   "nav": 8.14,
+   "premium_pct": -0.49,
+   "units": 1061017000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:09:36",
+   "aum": 8636678380.0
+  },
+  "00420A": {
+   "price": 9.72,
+   "nav": 9.73,
+   "premium_pct": -0.1,
+   "units": 49436000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:09:36",
+   "aum": 481012280.0
+  },
+  "00413A": {
+   "price": 8.75,
+   "nav": 8.75,
+   "premium_pct": 0.0,
+   "units": 134150000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:51",
+   "aum": 1173812500.0
+  },
+  "00407A": {
+   "price": 6.88,
+   "nav": 6.89,
+   "premium_pct": -0.15,
+   "units": 2628739000.0,
+   "units_change": -500000.0,
+   "quoted_at": "17:00:02",
+   "aum": 18112011710.0
+  },
+  "00984A": {
+   "price": 11.93,
+   "nav": 11.96,
+   "premium_pct": -0.25,
+   "units": 723958000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:45",
+   "aum": 8658537680.0
+  },
+  "00993A": {
+   "price": 8.91,
+   "nav": 8.91,
+   "premium_pct": 0.0,
+   "units": 784591000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:45",
+   "aum": 6990705810.0
+  },
+  "00402A": {
+   "price": 8.84,
+   "nav": 8.87,
+   "premium_pct": -0.34,
+   "units": 575127000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:45",
+   "aum": 5101376490.0
+  },
+  "00412A": {
+   "price": 6.84,
+   "nav": 6.88,
+   "premium_pct": -0.58,
+   "units": 934488000.0,
+   "units_change": 0.0,
+   "quoted_at": "14:59:47",
+   "aum": 6429277440.0
+  },
+  "00404A": {
+   "price": 7.55,
+   "nav": 7.5745,
+   "premium_pct": -0.32,
+   "units": 469795000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:38",
+   "aum": 3558462227.5
+  },
+  "00423A": {
+   "price": 10.07,
+   "nav": 10.0497,
+   "premium_pct": 0.2,
+   "units": 31852000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:37",
+   "aum": 320103044.4
+  },
+  "00425A": {
+   "price": 10.48,
+   "nav": 10.4679,
+   "premium_pct": 0.12,
+   "units": 27874000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:38",
+   "aum": 291782244.6
+  },
+  "00980D": {
+   "price": 19.41,
+   "nav": 19.3651,
+   "premium_pct": 0.23,
+   "units": 97957000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:46",
+   "aum": 1896947100.7000003
+  },
+  "00984D": {
+   "price": 9.63,
+   "nav": 9.6022,
+   "premium_pct": 0.29,
+   "units": 1206057000.0,
+   "units_change": 13000000.0,
+   "quoted_at": "16:59:40",
+   "aum": 11580800525.4
+  },
+  "00422A": {
+   "price": 9.95,
+   "nav": 9.96,
+   "premium_pct": -0.05,
+   "units": 34229000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:00",
+   "aum": 340920840.0
+  },
+  "00989A": {
+   "price": 16.09,
+   "nav": 16.02,
+   "premium_pct": 0.46,
+   "units": 59117000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:00",
+   "aum": 947054340.0
+  },
+  "00401A": {
+   "price": 11.03,
+   "nav": 10.98,
+   "premium_pct": 0.49,
+   "units": 393395000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:00",
+   "aum": 4319477100.0
+  },
+  "00421A": {
+   "price": 10.01,
+   "nav": 9.96,
+   "premium_pct": 0.45,
+   "units": 32834000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:00",
+   "aum": 327026640.0
+  },
+  "00985D": {
+   "price": 9.81,
+   "nav": 9.78,
+   "premium_pct": 0.34,
+   "units": 114732000.0,
+   "units_change": 1000000.0,
+   "quoted_at": "17:09:45",
+   "aum": 1122078960.0
+  },
+  "00419A": {
+   "price": 9.59,
+   "nav": 9.62,
+   "premium_pct": -0.31,
+   "units": 25509000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:09:53",
+   "aum": 245396579.99999997
+  },
+  "00405A": {
+   "price": 6.17,
+   "nav": 6.2,
+   "premium_pct": -0.48,
+   "units": 2798745000.0,
+   "units_change": -8000000.0,
+   "quoted_at": "17:05:00",
+   "aum": 17352219000.0
+  },
+  "00983D": {
+   "price": 9.82,
+   "nav": 9.829,
+   "premium_pct": -0.09,
+   "units": 88197000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:05:00",
+   "aum": 866888313.0
+  },
+  "00982D": {
+   "price": 9.5,
+   "nav": 9.526,
+   "premium_pct": -0.27,
+   "units": 64229000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:05:00",
+   "aum": 611845454.0
+  },
+  "00990A": {
+   "price": 13.86,
+   "nav": 13.86,
+   "premium_pct": 0.0,
+   "units": 1956022000.0,
+   "units_change": -7000000.0,
+   "quoted_at": "17:00:00",
+   "aum": 27110464920.0
+  },
+  "00400A": {
+   "price": 10.69,
+   "nav": 10.73,
+   "premium_pct": -0.37,
+   "units": 2460140000.0,
+   "units_change": -18500000.0,
+   "quoted_at": "16:59:53",
+   "aum": 26397302200.0
+  },
+  "00410A": {
+   "price": 9.47,
+   "nav": 9.51,
+   "premium_pct": -0.42,
+   "units": 206860000.0,
+   "units_change": -1000000.0,
+   "quoted_at": "13:59:47",
+   "aum": 1967238600.0
+  },
+  "00998A": {
+   "price": 15.3,
+   "nav": 15.3,
+   "premium_pct": 0.0,
+   "units": 422109000.0,
+   "units_change": -1500000.0,
+   "quoted_at": "16:59:58",
+   "aum": 6458267700.0
+  },
+  "00991A": {
+   "price": 11.27,
+   "nav": 11.33,
+   "premium_pct": -0.53,
+   "units": 4570916000.0,
+   "units_change": -8500000.0,
+   "quoted_at": "16:59:58",
+   "aum": 51788478280.0
+  },
+  "00986D": {
+   "price": 14.14,
+   "nav": 14.17,
+   "premium_pct": -0.21,
+   "units": 130177000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:58",
+   "aum": 1844608090.0
+  },
+  "00418A": {
+   "price": 7.73,
+   "nav": 7.77,
+   "premium_pct": -0.51,
+   "units": 973118000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:58",
+   "aum": 7561126860.0
+  },
+  "00409A": {
+   "price": 7.51,
+   "nav": 7.51,
+   "premium_pct": 0.0,
+   "units": 1430948000.0,
+   "units_change": -1500000.0,
+   "quoted_at": "16:59:58",
+   "aum": 10746419480.0
+  },
+  "00982A": {
+   "price": 15.84,
+   "nav": 15.87,
+   "premium_pct": -0.19,
+   "units": 2471436000.0,
+   "units_change": 0.0,
+   "quoted_at": "15:00:00",
+   "aum": 39221689320.0
+  },
+  "00992A": {
+   "price": 11.6,
+   "nav": 11.59,
+   "premium_pct": 0.09,
+   "units": 3250955000.0,
+   "units_change": 0.0,
+   "quoted_at": "15:00:00",
+   "aum": 37678568450.0
+  },
+  "00997A": {
+   "price": 9.46,
+   "nav": 9.48,
+   "premium_pct": -0.21,
+   "units": 961877000.0,
+   "units_change": 0.0,
+   "quoted_at": "17:00:00",
+   "aum": 9118593960.0
+  },
+  "00415A": {
+   "price": 6.49,
+   "nav": 6.5,
+   "premium_pct": -0.15,
+   "units": 1594690000.0,
+   "units_change": -500000.0,
+   "quoted_at": "15:00:00",
+   "aum": 10365485000.0
+  },
+  "00996A": {
+   "price": 8.83,
+   "nav": 8.82,
+   "premium_pct": 0.11,
+   "units": 487899000.0,
+   "units_change": 0.0,
+   "quoted_at": "16:59:48",
+   "aum": 4303269180.0
+  }
+ }
+}
